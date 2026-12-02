@@ -1,0 +1,5216 @@
+{
+  "database": "auction",
+  "date": "2026-11-27",
+  "connectionLabel": "已验证的远程 MySQL 连接",
+  "scope": "实时读取 information_schema 表、字段、索引、外键、生成列、视图及可见触发器元数据。实体关系以约束为准，候选逻辑关系依据字段注释和命名推断。未据此验证应用事务和实际业务数据。",
+  "tables": [
+    {
+      "name": "auction_users",
+      "label": "网站客户",
+      "group": "用户与员工",
+      "comment": "用户表",
+      "columns": [
+        {
+          "TABLE_NAME": "auction_users",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "user_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "ID"
+        },
+        {
+          "TABLE_NAME": "auction_users",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "user_num",
+          "COLUMN_TYPE": "bigint(20)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "auto_increment",
+          "COLUMN_COMMENT": "用户序列"
+        },
+        {
+          "TABLE_NAME": "auction_users",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "google_subject",
+          "COLUMN_TYPE": "varchar(255)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "Google账号sub，唯一身份标识，历史账号可空"
+        },
+        {
+          "TABLE_NAME": "auction_users",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "user_email",
+          "COLUMN_TYPE": "varchar(255)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "邮箱"
+        },
+        {
+          "TABLE_NAME": "auction_users",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "user_phone",
+          "COLUMN_TYPE": "varchar(255)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "客户电话号码，完善资料时必填"
+        },
+        {
+          "TABLE_NAME": "auction_users",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "user_name",
+          "COLUMN_TYPE": "varchar(255)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "客户名称，完善资料时必填"
+        },
+        {
+          "TABLE_NAME": "auction_users",
+          "ORDINAL_POSITION": "7",
+          "COLUMN_NAME": "user_country_code",
+          "COLUMN_TYPE": "varchar(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "客户国家ISO三字码（对应sys_countries.country_code_alpha3），完善资料时必填"
+        },
+        {
+          "TABLE_NAME": "auction_users",
+          "ORDINAL_POSITION": "8",
+          "COLUMN_NAME": "user_status_code",
+          "COLUMN_TYPE": "enum('REVIEW','NORMAL','FREEZE','LOGOUT')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "NORMAL",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "REVIEW(审核),NORMAL(正常),FREEZE(冻结),LOGOUT(注销)"
+        },
+        {
+          "TABLE_NAME": "auction_users",
+          "ORDINAL_POSITION": "9",
+          "COLUMN_NAME": "user_invite_code",
+          "COLUMN_TYPE": "varchar(8)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "邀请码，8位大小写字母和数字，区分大小写，全站唯一且不变"
+        },
+        {
+          "TABLE_NAME": "auction_users",
+          "ORDINAL_POSITION": "10",
+          "COLUMN_NAME": "user_level",
+          "COLUMN_TYPE": "int(11)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "0",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "用户等级"
+        },
+        {
+          "TABLE_NAME": "auction_users",
+          "ORDINAL_POSITION": "11",
+          "COLUMN_NAME": "user_exp_points",
+          "COLUMN_TYPE": "decimal(10,3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "0.000",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "用户经验值，理论上等于用户充值金额"
+        },
+        {
+          "TABLE_NAME": "auction_users",
+          "ORDINAL_POSITION": "12",
+          "COLUMN_NAME": "user_points",
+          "COLUMN_TYPE": "decimal(10,3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "0.000",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "用户积分"
+        },
+        {
+          "TABLE_NAME": "auction_users",
+          "ORDINAL_POSITION": "13",
+          "COLUMN_NAME": "user_freeze_points",
+          "COLUMN_TYPE": "decimal(10,3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "0.000",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "用户冻结积分"
+        },
+        {
+          "TABLE_NAME": "auction_users",
+          "ORDINAL_POSITION": "14",
+          "COLUMN_NAME": "profile_completed_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "资料首次完善时间（UTC），空表示未完善"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "user_id"
+          ]
+        },
+        {
+          "name": "uk_auction_users_google_subject",
+          "columns": [
+            "google_subject"
+          ]
+        },
+        {
+          "name": "uk_auction_users_invite_code",
+          "columns": [
+            "user_invite_code"
+          ]
+        },
+        {
+          "name": "user_num",
+          "columns": [
+            "user_num"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_user_email",
+          "unique": false,
+          "columns": [
+            "user_email"
+          ]
+        },
+        {
+          "name": "idx_user_phone",
+          "unique": false,
+          "columns": [
+            "user_phone"
+          ]
+        },
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "user_id"
+          ]
+        },
+        {
+          "name": "uk_auction_users_google_subject",
+          "unique": true,
+          "columns": [
+            "google_subject"
+          ]
+        },
+        {
+          "name": "uk_auction_users_invite_code",
+          "unique": true,
+          "columns": [
+            "user_invite_code"
+          ]
+        },
+        {
+          "name": "user_num",
+          "unique": true,
+          "columns": [
+            "user_num"
+          ]
+        }
+      ],
+      "generated": []
+    },
+    {
+      "name": "invite_history",
+      "label": "邀请记录",
+      "group": "用户与员工",
+      "comment": "用户邀请历史表",
+      "columns": [
+        {
+          "TABLE_NAME": "invite_history",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "invite_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "邀请记录ID"
+        },
+        {
+          "TABLE_NAME": "invite_history",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "invite_user_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "被邀请的用户id"
+        },
+        {
+          "TABLE_NAME": "invite_history",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "invite_user_code",
+          "COLUMN_TYPE": "varchar(255)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "邀请码"
+        },
+        {
+          "TABLE_NAME": "invite_history",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "invite_success",
+          "COLUMN_TYPE": "tinyint(1)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "0",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "是否生效，用户真正充值时才会生效 (0:否, 1:是)"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "invite_id"
+          ]
+        },
+        {
+          "name": "uk_invite_user_id",
+          "columns": [
+            "invite_user_id"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "invite_history_index_0",
+          "unique": false,
+          "columns": [
+            "invite_user_id"
+          ]
+        },
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "invite_id"
+          ]
+        },
+        {
+          "name": "uk_invite_user_id",
+          "unique": true,
+          "columns": [
+            "invite_user_id"
+          ]
+        }
+      ],
+      "generated": []
+    },
+    {
+      "name": "marketplace_auction_trade_work_orders",
+      "label": "拍卖成交工单",
+      "group": "业务工单",
+      "comment": "拍卖成交车款工单，一轮一单，全额支付及退款；总价不含保证金，取消或退款均不退保证金",
+      "columns": [
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "work_order_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "拍卖成交工单UUID，应用生成"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "work_order_no",
+          "COLUMN_TYPE": "varchar(64)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "应用生成的唯一业务工单编号，不可变"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "user_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "拍得车辆的网站用户UUID"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "成交车辆UUID"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "auction_session_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "拍卖配置UUID，一轮最多一张成交工单，取消或退款后也不复用"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "deposit_work_order_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "获胜用户本轮实际有效的保证金工单UUID"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "7",
+          "COLUMN_NAME": "total_points",
+          "COLUMN_TYPE": "decimal(10,3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "完整应付积分快照：拍得车价加额外费用，不含且不抵扣保证金；退款全额退此数"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "8",
+          "COLUMN_NAME": "status",
+          "COLUMN_TYPE": "enum('PENDING_PAYMENT','PAID','CANCELLED','REFUNDED')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": "PENDING_PAYMENT",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "待支付、已全额支付、已取消、已全额退款"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "9",
+          "COLUMN_NAME": "created_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "应用写入的创建时间UTC"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "10",
+          "COLUMN_NAME": "updated_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "应用写入的最后修改时间UTC"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "11",
+          "COLUMN_NAME": "processed_by",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "最后处理本单的真实企业员工UUID；尚无员工处理时为空"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "12",
+          "COLUMN_NAME": "processed_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "对应员工最后处理时间UTC，与processed_by成对填写"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "13",
+          "COLUMN_NAME": "remark",
+          "COLUMN_TYPE": "text",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "工单备注说明"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "14",
+          "COLUMN_NAME": "paid_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "全额支付车款的时间UTC，退款后保留"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "15",
+          "COLUMN_NAME": "cancelled_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "未支付工单取消时间UTC，保证金不退"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "16",
+          "COLUMN_NAME": "cancellation_reason",
+          "COLUMN_TYPE": "varchar(500)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "取消原因可空；填写时非空白且最多500字符"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "17",
+          "COLUMN_NAME": "refunded_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "全额退回total_points的时间UTC，保证金不退"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_trade_work_orders",
+          "ORDINAL_POSITION": "18",
+          "COLUMN_NAME": "refund_reason",
+          "COLUMN_TYPE": "varchar(500)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "退款原因，已退款时必填且非空白"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "work_order_id"
+          ]
+        },
+        {
+          "name": "uk_matwo_no",
+          "columns": [
+            "work_order_no"
+          ]
+        },
+        {
+          "name": "uk_matwo_session",
+          "columns": [
+            "auction_session_id"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_matwo_car_status",
+          "unique": false,
+          "columns": [
+            "car_id",
+            "status"
+          ]
+        },
+        {
+          "name": "idx_matwo_deposit_reference",
+          "unique": false,
+          "columns": [
+            "deposit_work_order_id",
+            "user_id",
+            "car_id",
+            "auction_session_id"
+          ]
+        },
+        {
+          "name": "idx_matwo_processed_by",
+          "unique": false,
+          "columns": [
+            "processed_by"
+          ]
+        },
+        {
+          "name": "idx_matwo_session_car",
+          "unique": false,
+          "columns": [
+            "auction_session_id",
+            "car_id"
+          ]
+        },
+        {
+          "name": "idx_matwo_status_created",
+          "unique": false,
+          "columns": [
+            "status",
+            "created_at"
+          ]
+        },
+        {
+          "name": "idx_matwo_user_created",
+          "unique": false,
+          "columns": [
+            "user_id",
+            "created_at"
+          ]
+        },
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "work_order_id"
+          ]
+        },
+        {
+          "name": "uk_matwo_no",
+          "unique": true,
+          "columns": [
+            "work_order_no"
+          ]
+        },
+        {
+          "name": "uk_matwo_session",
+          "unique": true,
+          "columns": [
+            "auction_session_id"
+          ]
+        }
+      ],
+      "generated": []
+    },
+    {
+      "name": "marketplace_auction_work_orders",
+      "label": "参拍保证金工单",
+      "group": "业务工单",
+      "comment": "用户参拍及保证金冻结工单",
+      "columns": [
+        {
+          "TABLE_NAME": "marketplace_auction_work_orders",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "work_order_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "参拍工单UUID，应用生成"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_work_orders",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "user_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "所属网站用户UUID"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_work_orders",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "本次参拍车辆UUID"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_work_orders",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "auction_session_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "引用sys_car_auction_settings.auction_settings_id，一轮只含本车"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_work_orders",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "status",
+          "COLUMN_TYPE": "enum('PENDING_PAYMENT','PAID','EXPIRED','SETTLED')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": "PENDING_PAYMENT",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "待支付、已冻结保证金、已失效、拍得后保证金已结算；SETTLED不再占用冻结积分"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_work_orders",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "deposit_points",
+          "COLUMN_TYPE": "decimal(10,3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "本单保证金积分，冻结后保留原数供解冻使用"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_work_orders",
+          "ORDINAL_POSITION": "7",
+          "COLUMN_NAME": "payment_deadline",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "建单时开拍时间快照UTC，不随轮次编辑改变"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_work_orders",
+          "ORDINAL_POSITION": "8",
+          "COLUMN_NAME": "paid_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "保证金成功冻结时间UTC，解冻后保留"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_work_orders",
+          "ORDINAL_POSITION": "9",
+          "COLUMN_NAME": "expired_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "实际失效时间UTC，不是支付截止时间"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_work_orders",
+          "ORDINAL_POSITION": "10",
+          "COLUMN_NAME": "expired_by",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "人工失效记录真实员工UUID；系统超时、成交未拍得或流拍结算时为空"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_work_orders",
+          "ORDINAL_POSITION": "11",
+          "COLUMN_NAME": "expiration_reason",
+          "COLUMN_TYPE": "varchar(500)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "解冻或失效原因"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_work_orders",
+          "ORDINAL_POSITION": "12",
+          "COLUMN_NAME": "expiration_reason_code",
+          "COLUMN_TYPE": "varchar(64)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "系统失效原因稳定编码；人工原因或未识别历史为空"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_work_orders",
+          "ORDINAL_POSITION": "13",
+          "COLUMN_NAME": "created_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "应用写入的创建时间UTC"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_work_orders",
+          "ORDINAL_POSITION": "14",
+          "COLUMN_NAME": "updated_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "应用写入的最后修改时间UTC"
+        },
+        {
+          "TABLE_NAME": "marketplace_auction_work_orders",
+          "ORDINAL_POSITION": "15",
+          "COLUMN_NAME": "active_user_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "STORED GENERATED",
+          "COLUMN_COMMENT": "只读生成列，仅待支付或已冻结保证金单占用活跃唯一性"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "work_order_id"
+          ]
+        },
+        {
+          "name": "uk_mawo_active_user_session_car",
+          "columns": [
+            "active_user_id",
+            "auction_session_id",
+            "car_id"
+          ]
+        },
+        {
+          "name": "uk_mawo_trade_reference",
+          "columns": [
+            "work_order_id",
+            "user_id",
+            "car_id",
+            "auction_session_id"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_mawo_car",
+          "unique": false,
+          "columns": [
+            "car_id"
+          ]
+        },
+        {
+          "name": "idx_mawo_expired_by",
+          "unique": false,
+          "columns": [
+            "expired_by"
+          ]
+        },
+        {
+          "name": "idx_mawo_payment_deadline",
+          "unique": false,
+          "columns": [
+            "status",
+            "payment_deadline"
+          ]
+        },
+        {
+          "name": "idx_mawo_session_car_status",
+          "unique": false,
+          "columns": [
+            "auction_session_id",
+            "car_id",
+            "status"
+          ]
+        },
+        {
+          "name": "idx_mawo_user_created",
+          "unique": false,
+          "columns": [
+            "user_id",
+            "created_at"
+          ]
+        },
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "work_order_id"
+          ]
+        },
+        {
+          "name": "uk_mawo_active_user_session_car",
+          "unique": true,
+          "columns": [
+            "active_user_id",
+            "auction_session_id",
+            "car_id"
+          ]
+        },
+        {
+          "name": "uk_mawo_trade_reference",
+          "unique": true,
+          "columns": [
+            "work_order_id",
+            "user_id",
+            "car_id",
+            "auction_session_id"
+          ]
+        }
+      ],
+      "generated": [
+        {
+          "TABLE_NAME": "marketplace_auction_work_orders",
+          "COLUMN_NAME": "active_user_id",
+          "GENERATION_EXPRESSION": "(case when (`status` in (_utf8mb4\\'PENDING_PAYMENT\\',_utf8mb4\\'PAID\\')) then `user_id` else NULL end)"
+        }
+      ]
+    },
+    {
+      "name": "marketplace_fixed_price_deposit_work_orders",
+      "label": "直售锁定金工单",
+      "group": "业务工单",
+      "comment": "直售定金及保证金冻结工单",
+      "columns": [
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "work_order_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "应用生成的工单UUID"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "user_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "网站客户UUID"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "直售车辆UUID，不关联拍卖轮次"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "lock_type",
+          "COLUMN_TYPE": "enum('MEMBER_DEPOSIT','POINTS_GUARANTEE')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "锁定类型：会员定金抵车款，等级不足保证金成交后退回"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "deposit_points",
+          "COLUMN_TYPE": "decimal(10,3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "锁定积分快照：定金或保证金，三位小数"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "vehicle_price_points",
+          "COLUMN_TYPE": "decimal(10,3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "下单时车辆标价积分，不含额外费用"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "7",
+          "COLUMN_NAME": "total_points",
+          "COLUMN_TYPE": "decimal(10,3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "完整车款积分快照：标价加必收费用，已包含可抵扣定金，不含保证金"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "8",
+          "COLUMN_NAME": "status",
+          "COLUMN_TYPE": "enum('PENDING_PAYMENT','PAID','SETTLED','RELEASED','EXPIRED')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": "PENDING_PAYMENT",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "当前工单业务状态"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "9",
+          "COLUMN_NAME": "payment_deadline",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "支付截止快照UTC；锁定金单为建单截止，车款单为锁车截止"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "10",
+          "COLUMN_NAME": "paid_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "实际成功支付时间UTC；锁定金单表示冻结，车款单表示全额扣款"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "11",
+          "COLUMN_NAME": "lock_expires_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "冻结成功后计算的锁车截止UTC"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "12",
+          "COLUMN_NAME": "completed_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "成交时定金抵款或保证金释放的时间UTC"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "13",
+          "COLUMN_NAME": "expired_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "实际失效时间UTC"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "14",
+          "COLUMN_NAME": "expired_by",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "人工关闭的真实员工UUID，系统及客户操作为空"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "15",
+          "COLUMN_NAME": "expiration_reason",
+          "COLUMN_TYPE": "varchar(500)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "失效原因，失效时必填"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "16",
+          "COLUMN_NAME": "expiration_reason_code",
+          "COLUMN_TYPE": "varchar(64)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "系统失效或默认取消原因编码；人工原文或未识别历史为空"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "17",
+          "COLUMN_NAME": "created_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "应用写入创建时间UTC"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "18",
+          "COLUMN_NAME": "updated_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "应用写入最后变更时间UTC"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "19",
+          "COLUMN_NAME": "active_user_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "STORED GENERATED",
+          "COLUMN_COMMENT": "只读生成列，维护活跃单及车辆唯一占用"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "ORDINAL_POSITION": "20",
+          "COLUMN_NAME": "locked_car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "STORED GENERATED",
+          "COLUMN_COMMENT": "只读生成列，维护活跃单及车辆唯一占用"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "work_order_id"
+          ]
+        },
+        {
+          "name": "uk_mfpd_active_user_car",
+          "columns": [
+            "active_user_id",
+            "car_id"
+          ]
+        },
+        {
+          "name": "uk_mfpd_locked_car",
+          "columns": [
+            "locked_car_id"
+          ]
+        },
+        {
+          "name": "uk_mfpd_trade_reference",
+          "columns": [
+            "work_order_id",
+            "user_id",
+            "car_id"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "fk_mfpd_expired_by",
+          "unique": false,
+          "columns": [
+            "expired_by"
+          ]
+        },
+        {
+          "name": "idx_mfpd_car_created",
+          "unique": false,
+          "columns": [
+            "car_id",
+            "created_at"
+          ]
+        },
+        {
+          "name": "idx_mfpd_lock_due",
+          "unique": false,
+          "columns": [
+            "status",
+            "lock_expires_at",
+            "work_order_id"
+          ]
+        },
+        {
+          "name": "idx_mfpd_payment_due",
+          "unique": false,
+          "columns": [
+            "status",
+            "payment_deadline",
+            "work_order_id"
+          ]
+        },
+        {
+          "name": "idx_mfpd_user_created",
+          "unique": false,
+          "columns": [
+            "user_id",
+            "created_at"
+          ]
+        },
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "work_order_id"
+          ]
+        },
+        {
+          "name": "uk_mfpd_active_user_car",
+          "unique": true,
+          "columns": [
+            "active_user_id",
+            "car_id"
+          ]
+        },
+        {
+          "name": "uk_mfpd_locked_car",
+          "unique": true,
+          "columns": [
+            "locked_car_id"
+          ]
+        },
+        {
+          "name": "uk_mfpd_trade_reference",
+          "unique": true,
+          "columns": [
+            "work_order_id",
+            "user_id",
+            "car_id"
+          ]
+        }
+      ],
+      "generated": [
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "COLUMN_NAME": "active_user_id",
+          "GENERATION_EXPRESSION": "(case when (`status` in (_utf8mb4\\'PENDING_PAYMENT\\',_utf8mb4\\'PAID\\')) then `user_id` else NULL end)"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_deposit_work_orders",
+          "COLUMN_NAME": "locked_car_id",
+          "GENERATION_EXPRESSION": "(case when (`status` = _utf8mb4\\'PAID\\') then `car_id` else NULL end)"
+        }
+      ]
+    },
+    {
+      "name": "marketplace_fixed_price_work_orders",
+      "label": "直售车款工单",
+      "group": "业务工单",
+      "comment": "用户直售积分定金及车款交易工单",
+      "columns": [
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "work_order_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "应用生成的工单UUID"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "user_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "网站客户UUID"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "直售车辆UUID，不关联拍卖轮次"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "status",
+          "COLUMN_TYPE": "enum('PENDING_PAYMENT','PAID','CANCELLED','EXPIRED','REFUNDED')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": "PENDING_PAYMENT",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "当前工单业务状态"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "paid_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "实际成功支付时间UTC；锁定金单表示冻结，车款单表示全额扣款"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "expired_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "实际失效时间UTC"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "7",
+          "COLUMN_NAME": "expiration_reason",
+          "COLUMN_TYPE": "varchar(500)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "失效原因，失效时必填"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "8",
+          "COLUMN_NAME": "expiration_reason_code",
+          "COLUMN_TYPE": "varchar(64)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "系统失效原因编码；历史可空，当前仅锁车付款超时"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "9",
+          "COLUMN_NAME": "created_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "应用写入创建时间UTC"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "10",
+          "COLUMN_NAME": "updated_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "应用写入最后变更时间UTC"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "11",
+          "COLUMN_NAME": "work_order_no",
+          "COLUMN_TYPE": "varchar(64)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "不可变唯一业务编号"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "12",
+          "COLUMN_NAME": "deposit_work_order_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "本单实际冻结的锁定金单UUID，用户和车辆须一致"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "13",
+          "COLUMN_NAME": "total_points",
+          "COLUMN_TYPE": "decimal(10,3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "完整车款积分快照：标价加必收费用，已包含可抵扣定金，不含保证金"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "14",
+          "COLUMN_NAME": "payment_deadline",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "支付截止快照UTC；锁定金单为建单截止，车款单为锁车截止"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "15",
+          "COLUMN_NAME": "cancelled_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "主动取消时间UTC"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "16",
+          "COLUMN_NAME": "cancellation_reason",
+          "COLUMN_TYPE": "varchar(500)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "主动取消原因，可空"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "17",
+          "COLUMN_NAME": "refunded_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "完整车款退款时间UTC"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "18",
+          "COLUMN_NAME": "refund_reason",
+          "COLUMN_TYPE": "varchar(500)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "退款原因，退款时必填"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "19",
+          "COLUMN_NAME": "processed_by",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "最后处理本单的真实员工UUID，用户及系统不冒充员工"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "20",
+          "COLUMN_NAME": "processed_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "对应员工处理时间UTC，与处理人成对"
+        },
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "ORDINAL_POSITION": "21",
+          "COLUMN_NAME": "locked_car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "STORED GENERATED",
+          "COLUMN_COMMENT": "只读生成列，维护活跃单及车辆唯一占用"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "work_order_id"
+          ]
+        },
+        {
+          "name": "uk_mfwo_deposit",
+          "columns": [
+            "deposit_work_order_id"
+          ]
+        },
+        {
+          "name": "uk_mfwo_locked_car",
+          "columns": [
+            "locked_car_id"
+          ]
+        },
+        {
+          "name": "uk_mfwo_no",
+          "columns": [
+            "work_order_no"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "fk_mfwo_deposit",
+          "unique": false,
+          "columns": [
+            "deposit_work_order_id",
+            "user_id",
+            "car_id"
+          ]
+        },
+        {
+          "name": "fk_mfwo_processed_by",
+          "unique": false,
+          "columns": [
+            "processed_by"
+          ]
+        },
+        {
+          "name": "idx_mfwo_car_created",
+          "unique": false,
+          "columns": [
+            "car_id",
+            "created_at"
+          ]
+        },
+        {
+          "name": "idx_mfwo_status_created",
+          "unique": false,
+          "columns": [
+            "status",
+            "created_at"
+          ]
+        },
+        {
+          "name": "idx_mfwo_user_created",
+          "unique": false,
+          "columns": [
+            "user_id",
+            "created_at"
+          ]
+        },
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "work_order_id"
+          ]
+        },
+        {
+          "name": "uk_mfwo_deposit",
+          "unique": true,
+          "columns": [
+            "deposit_work_order_id"
+          ]
+        },
+        {
+          "name": "uk_mfwo_locked_car",
+          "unique": true,
+          "columns": [
+            "locked_car_id"
+          ]
+        },
+        {
+          "name": "uk_mfwo_no",
+          "unique": true,
+          "columns": [
+            "work_order_no"
+          ]
+        }
+      ],
+      "generated": [
+        {
+          "TABLE_NAME": "marketplace_fixed_price_work_orders",
+          "COLUMN_NAME": "locked_car_id",
+          "GENERATION_EXPRESSION": "(case when (`status` in (_utf8mb4\\'PENDING_PAYMENT\\',_utf8mb4\\'PAID\\')) then `car_id` else NULL end)"
+        }
+      ]
+    },
+    {
+      "name": "marketplace_inquiry_work_orders",
+      "label": "询价跟进工单",
+      "group": "业务工单",
+      "comment": "用户车辆询价及运维跟进工单",
+      "columns": [
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "work_order_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "询价工单UUID，应用生成"
+        },
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "user_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "发起询价的网站用户UUID"
+        },
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "询价车辆UUID"
+        },
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "status",
+          "COLUMN_TYPE": "enum('PENDING_INQUIRY','PENDING_TRADE','TRADED','ABORTED')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": "PENDING_INQUIRY",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "待询价、待交易、已交易、中止工单"
+        },
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "inquiry_content",
+          "COLUMN_TYPE": "varchar(2000)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "用户提交的询价内容或备注"
+        },
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "assigned_staff_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "首次跟进员工UUID，首次跟进前为空，后续不转派"
+        },
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "ORDINAL_POSITION": "7",
+          "COLUMN_NAME": "follow_up_note",
+          "COLUMN_TYPE": "text",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "当前后台跟进摘要，不向网站用户公开"
+        },
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "ORDINAL_POSITION": "8",
+          "COLUMN_NAME": "closed_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "交易完成或中止的时间UTC"
+        },
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "ORDINAL_POSITION": "9",
+          "COLUMN_NAME": "closed_by",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "确认交易完成或中止的员工UUID"
+        },
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "ORDINAL_POSITION": "10",
+          "COLUMN_NAME": "close_reason",
+          "COLUMN_TYPE": "varchar(500)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "中止原因，可空；自动关闭记录业务原因"
+        },
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "ORDINAL_POSITION": "11",
+          "COLUMN_NAME": "close_reason_code",
+          "COLUMN_TYPE": "varchar(64)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "车辆联动中止原因编码；人工原因或未识别历史为空"
+        },
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "ORDINAL_POSITION": "12",
+          "COLUMN_NAME": "voucher_image_key",
+          "COLUMN_TYPE": "varchar(255)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "本单交易凭证永久相对键，成交必填，仅员工读取且不可替换"
+        },
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "ORDINAL_POSITION": "13",
+          "COLUMN_NAME": "created_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "应用写入的创建时间UTC"
+        },
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "ORDINAL_POSITION": "14",
+          "COLUMN_NAME": "updated_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "应用写入的最后修改时间UTC"
+        },
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "ORDINAL_POSITION": "15",
+          "COLUMN_NAME": "active_user_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "STORED GENERATED",
+          "COLUMN_COMMENT": "未结束询价用户，只读生成列"
+        },
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "ORDINAL_POSITION": "16",
+          "COLUMN_NAME": "traded_car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "STORED GENERATED",
+          "COLUMN_COMMENT": "已成交车辆，只读生成列"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "work_order_id"
+          ]
+        },
+        {
+          "name": "uk_miwo_active_user_car",
+          "columns": [
+            "active_user_id",
+            "car_id"
+          ]
+        },
+        {
+          "name": "uk_miwo_traded_car",
+          "columns": [
+            "traded_car_id"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_miwo_car_created",
+          "unique": false,
+          "columns": [
+            "car_id",
+            "created_at"
+          ]
+        },
+        {
+          "name": "idx_miwo_closed_by",
+          "unique": false,
+          "columns": [
+            "closed_by"
+          ]
+        },
+        {
+          "name": "idx_miwo_staff_status",
+          "unique": false,
+          "columns": [
+            "assigned_staff_id",
+            "status",
+            "created_at"
+          ]
+        },
+        {
+          "name": "idx_miwo_status_created",
+          "unique": false,
+          "columns": [
+            "status",
+            "created_at"
+          ]
+        },
+        {
+          "name": "idx_miwo_user_created",
+          "unique": false,
+          "columns": [
+            "user_id",
+            "created_at"
+          ]
+        },
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "work_order_id"
+          ]
+        },
+        {
+          "name": "uk_miwo_active_user_car",
+          "unique": true,
+          "columns": [
+            "active_user_id",
+            "car_id"
+          ]
+        },
+        {
+          "name": "uk_miwo_traded_car",
+          "unique": true,
+          "columns": [
+            "traded_car_id"
+          ]
+        }
+      ],
+      "generated": [
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "COLUMN_NAME": "active_user_id",
+          "GENERATION_EXPRESSION": "(case when (`status` in (_utf8mb4\\'PENDING_INQUIRY\\',_utf8mb4\\'PENDING_TRADE\\')) then `user_id` else NULL end)"
+        },
+        {
+          "TABLE_NAME": "marketplace_inquiry_work_orders",
+          "COLUMN_NAME": "traded_car_id",
+          "GENERATION_EXPRESSION": "(case when (`status` = _utf8mb4\\'TRADED\\') then `car_id` else NULL end)"
+        }
+      ]
+    },
+    {
+      "name": "member_points_adjustment_history",
+      "label": "积分人工调整记录",
+      "group": "用户与员工",
+      "comment": "企业人员调整网站客户积分的历史记录",
+      "columns": [
+        {
+          "TABLE_NAME": "member_points_adjustment_history",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "history_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "调整记录UUID"
+        },
+        {
+          "TABLE_NAME": "member_points_adjustment_history",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "user_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "网站客户UUID"
+        },
+        {
+          "TABLE_NAME": "member_points_adjustment_history",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "operator_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "实际操作员工UUID"
+        },
+        {
+          "TABLE_NAME": "member_points_adjustment_history",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "delta",
+          "COLUMN_TYPE": "decimal(10,3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "本次人工调整增减量：正数增加、负数扣减，单位积分"
+        },
+        {
+          "TABLE_NAME": "member_points_adjustment_history",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "voucher_image_url",
+          "COLUMN_TYPE": "varchar(255)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "凭证图片永久相对存储键，可空；不存临时URL"
+        },
+        {
+          "TABLE_NAME": "member_points_adjustment_history",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "operated_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "服务器生成的操作时间，UTC毫秒"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "history_id"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_mpah_operator_time",
+          "unique": false,
+          "columns": [
+            "operator_id",
+            "operated_at"
+          ]
+        },
+        {
+          "name": "idx_mpah_user_time",
+          "unique": false,
+          "columns": [
+            "user_id",
+            "operated_at"
+          ]
+        },
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "history_id"
+          ]
+        }
+      ],
+      "generated": []
+    },
+    {
+      "name": "sys_car_auction_settings",
+      "label": "拍卖轮次",
+      "group": "销售与轮次",
+      "comment": "车辆拍卖轮次配置，独立UUID；每车最多一个生效轮次，历史只读，底价仅员工可见",
+      "columns": [
+        {
+          "TABLE_NAME": "sys_car_auction_settings",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "auction_settings_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "独立拍卖轮次UUID，应用生成，一轮只含本车"
+        },
+        {
+          "TABLE_NAME": "sys_car_auction_settings",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "车辆UUID，同车允许多个历史轮次"
+        },
+        {
+          "TABLE_NAME": "sys_car_auction_settings",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "is_active",
+          "COLUMN_TYPE": "tinyint(1)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "1",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "是否生效，0为不可恢复的历史轮次，1为当前轮次"
+        },
+        {
+          "TABLE_NAME": "sys_car_auction_settings",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "reserve_amount",
+          "COLUMN_TYPE": "decimal(18,3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "拍卖内部底价积分，三位小数；NULL表示无底价，有值大于0，仅正常企业人员可读写"
+        },
+        {
+          "TABLE_NAME": "sys_car_auction_settings",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "bid_increment",
+          "COLUMN_TYPE": "decimal(18,3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "每次加价的积分幅度，三位小数；有值大于0，草稿可空，发布拍卖车辆时必填"
+        },
+        {
+          "TABLE_NAME": "sys_car_auction_settings",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "currency_code",
+          "COLUMN_TYPE": "char(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "拍卖金额币种ISO三字码，内部底价及加价步长共用，必须与sys_car_sales中该车币种一致"
+        },
+        {
+          "TABLE_NAME": "sys_car_auction_settings",
+          "ORDINAL_POSITION": "7",
+          "COLUMN_NAME": "auction_start_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "拍卖开始时间，UTC毫秒精度；草稿可空，发布拍卖车辆时必填"
+        },
+        {
+          "TABLE_NAME": "sys_car_auction_settings",
+          "ORDINAL_POSITION": "8",
+          "COLUMN_NAME": "auction_end_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "拍卖结束时间，UTC毫秒精度；发布时必填，必须晚于开始时间"
+        },
+        {
+          "TABLE_NAME": "sys_car_auction_settings",
+          "ORDINAL_POSITION": "9",
+          "COLUMN_NAME": "updated_by",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "最后更新人ID，关联现有后台账号体系，由应用校验"
+        },
+        {
+          "TABLE_NAME": "sys_car_auction_settings",
+          "ORDINAL_POSITION": "10",
+          "COLUMN_NAME": "updated_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "CURRENT_TIMESTAMP(3)",
+          "EXTRA": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP(3)",
+          "COLUMN_COMMENT": "最后更新时间，UTC时间，精确到毫秒"
+        },
+        {
+          "TABLE_NAME": "sys_car_auction_settings",
+          "ORDINAL_POSITION": "11",
+          "COLUMN_NAME": "active_car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "STORED GENERATED",
+          "COLUMN_COMMENT": "只读生成列，约束每车最多一个生效轮次"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "auction_settings_id"
+          ]
+        },
+        {
+          "name": "uk_car_auction_active",
+          "columns": [
+            "active_car_id"
+          ]
+        },
+        {
+          "name": "uk_car_auction_id_car",
+          "columns": [
+            "auction_settings_id",
+            "car_id"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_car_auction_settings_currency",
+          "unique": false,
+          "columns": [
+            "car_id",
+            "currency_code"
+          ]
+        },
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "auction_settings_id"
+          ]
+        },
+        {
+          "name": "uk_car_auction_active",
+          "unique": true,
+          "columns": [
+            "active_car_id"
+          ]
+        },
+        {
+          "name": "uk_car_auction_id_car",
+          "unique": true,
+          "columns": [
+            "auction_settings_id",
+            "car_id"
+          ]
+        }
+      ],
+      "generated": [
+        {
+          "TABLE_NAME": "sys_car_auction_settings",
+          "COLUMN_NAME": "active_car_id",
+          "GENERATION_EXPRESSION": "(case when (`is_active` = 1) then `car_id` else NULL end)"
+        }
+      ]
+    },
+    {
+      "name": "sys_car_brands",
+      "label": "汽车品牌",
+      "group": "基础字典",
+      "comment": "主要汽车品牌字典表",
+      "columns": [
+        {
+          "TABLE_NAME": "sys_car_brands",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "brand_id",
+          "COLUMN_TYPE": "int(11)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "auto_increment",
+          "COLUMN_COMMENT": "品牌主键ID"
+        },
+        {
+          "TABLE_NAME": "sys_car_brands",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "brand_name_cn",
+          "COLUMN_TYPE": "varchar(100)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "品牌中文名称"
+        },
+        {
+          "TABLE_NAME": "sys_car_brands",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "brand_name_en",
+          "COLUMN_TYPE": "varchar(100)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "品牌英文名称"
+        },
+        {
+          "TABLE_NAME": "sys_car_brands",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "first_letter",
+          "COLUMN_TYPE": "char(1)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "拼音或英文首字母（用于前端A-Z索引）"
+        },
+        {
+          "TABLE_NAME": "sys_car_brands",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "country_code_alpha3",
+          "COLUMN_TYPE": "varchar(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "所属国家ISO三字码（关联sys_countries表）"
+        },
+        {
+          "TABLE_NAME": "sys_car_brands",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "logo_url",
+          "COLUMN_TYPE": "varchar(255)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "品牌Logo图片URL"
+        },
+        {
+          "TABLE_NAME": "sys_car_brands",
+          "ORDINAL_POSITION": "7",
+          "COLUMN_NAME": "sort_order",
+          "COLUMN_TYPE": "int(11)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "0",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "排序权重（数值越大越靠前）"
+        },
+        {
+          "TABLE_NAME": "sys_car_brands",
+          "ORDINAL_POSITION": "8",
+          "COLUMN_NAME": "status",
+          "COLUMN_TYPE": "tinyint(1)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "1",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "状态（1:启用, 0:禁用）"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "brand_id"
+          ]
+        },
+        {
+          "name": "uk_brand_name_cn",
+          "columns": [
+            "brand_name_cn"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_country_code",
+          "unique": false,
+          "columns": [
+            "country_code_alpha3"
+          ]
+        },
+        {
+          "name": "idx_first_letter",
+          "unique": false,
+          "columns": [
+            "first_letter"
+          ]
+        },
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "brand_id"
+          ]
+        },
+        {
+          "name": "uk_brand_name_cn",
+          "unique": true,
+          "columns": [
+            "brand_name_cn"
+          ]
+        }
+      ],
+      "generated": []
+    },
+    {
+      "name": "sys_car_damage_types",
+      "label": "损伤类型",
+      "group": "基础字典",
+      "comment": "车辆损伤类型字典表",
+      "columns": [
+        {
+          "TABLE_NAME": "sys_car_damage_types",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "damage_type_id",
+          "COLUMN_TYPE": "int(11)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "auto_increment",
+          "COLUMN_COMMENT": "损伤类型主键ID"
+        },
+        {
+          "TABLE_NAME": "sys_car_damage_types",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "damage_code",
+          "COLUMN_TYPE": "varchar(40)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "损伤类型唯一编码，如FRONT前部损伤、WATER水淹损伤"
+        },
+        {
+          "TABLE_NAME": "sys_car_damage_types",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "damage_type_name_cn",
+          "COLUMN_TYPE": "varchar(80)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "损伤类型中文名称"
+        },
+        {
+          "TABLE_NAME": "sys_car_damage_types",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "damage_type_name_en",
+          "COLUMN_TYPE": "varchar(80)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "损伤类型英文名称"
+        },
+        {
+          "TABLE_NAME": "sys_car_damage_types",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "sort_order",
+          "COLUMN_TYPE": "int(11)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "0",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "排序权重（数值越大越靠前，权重相同时按主键升序）"
+        },
+        {
+          "TABLE_NAME": "sys_car_damage_types",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "status",
+          "COLUMN_TYPE": "tinyint(1)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "1",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "状态（1:启用, 0:禁用）"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "damage_type_id"
+          ]
+        },
+        {
+          "name": "uk_damage_code",
+          "columns": [
+            "damage_code"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "damage_type_id"
+          ]
+        },
+        {
+          "name": "uk_damage_code",
+          "unique": true,
+          "columns": [
+            "damage_code"
+          ]
+        }
+      ],
+      "generated": []
+    },
+    {
+      "name": "sys_car_damages",
+      "label": "车辆损伤关联",
+      "group": "车辆主档与附件",
+      "comment": "车辆多种损伤，禁止逗号拼接",
+      "columns": [
+        {
+          "TABLE_NAME": "sys_car_damages",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "damage_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "车辆损伤记录UUID，由应用生成"
+        },
+        {
+          "TABLE_NAME": "sys_car_damages",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "车辆ID，关联sys_cars.car_id"
+        },
+        {
+          "TABLE_NAME": "sys_car_damages",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "damage_type_id",
+          "COLUMN_TYPE": "int(11)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "损伤类型ID，关联sys_car_damage_types.damage_type_id"
+        },
+        {
+          "TABLE_NAME": "sys_car_damages",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "description",
+          "COLUMN_TYPE": "varchar(1000)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "该种损伤的具体位置、程度及补充说明"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "damage_id"
+          ]
+        },
+        {
+          "name": "uk_car_damage_car_type",
+          "columns": [
+            "car_id",
+            "damage_type_id"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_car_damage_type_car",
+          "unique": false,
+          "columns": [
+            "damage_type_id",
+            "car_id"
+          ]
+        },
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "damage_id"
+          ]
+        },
+        {
+          "name": "uk_car_damage_car_type",
+          "unique": true,
+          "columns": [
+            "car_id",
+            "damage_type_id"
+          ]
+        }
+      ],
+      "generated": []
+    },
+    {
+      "name": "sys_car_fees",
+      "label": "公开费用",
+      "group": "销售与轮次",
+      "comment": "公开费用明细；缺失费用不代表免费",
+      "columns": [
+        {
+          "TABLE_NAME": "sys_car_fees",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "fee_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "额外费用项目主键ID"
+        },
+        {
+          "TABLE_NAME": "sys_car_fees",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "车辆ID，关联sys_cars.car_id"
+        },
+        {
+          "TABLE_NAME": "sys_car_fees",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "fee_type",
+          "COLUMN_TYPE": "enum('SERVICE','TRANSPORT','TAX','OTHER')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "费用类型（SERVICE:服务费, TRANSPORT:运输费, TAX:税费, OTHER:其他费用）"
+        },
+        {
+          "TABLE_NAME": "sys_car_fees",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "fee_name",
+          "COLUMN_TYPE": "varchar(150)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "费用项目名称，用于详情展示"
+        },
+        {
+          "TABLE_NAME": "sys_car_fees",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "charge_type",
+          "COLUMN_TYPE": "enum('FIXED','PERCENTAGE','QUOTE','INCLUDED')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "计费方式（FIXED:固定金额, PERCENTAGE:按比例, QUOTE:待核价, INCLUDED:已含在车价中）"
+        },
+        {
+          "TABLE_NAME": "sys_car_fees",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "amount",
+          "COLUMN_TYPE": "decimal(18,3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "固定费用积分，非负，三位小数；仅FIXED方式填写，其他方式必须为NULL"
+        },
+        {
+          "TABLE_NAME": "sys_car_fees",
+          "ORDINAL_POSITION": "7",
+          "COLUMN_NAME": "currency_code",
+          "COLUMN_TYPE": "char(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "固定费用币种ISO三字码；仅FIXED方式填写，可不同于车价币种，须明确展示"
+        },
+        {
+          "TABLE_NAME": "sys_car_fees",
+          "ORDINAL_POSITION": "8",
+          "COLUMN_NAME": "rate_percent",
+          "COLUMN_TYPE": "decimal(7,4)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "费用百分比，5表示5%，范围0至100；仅PERCENTAGE方式填写"
+        },
+        {
+          "TABLE_NAME": "sys_car_fees",
+          "ORDINAL_POSITION": "9",
+          "COLUMN_NAME": "calculation_basis",
+          "COLUMN_TYPE": "varchar(200)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "百分比计算基数说明，如成交车价；仅PERCENTAGE方式填写且不可为空"
+        },
+        {
+          "TABLE_NAME": "sys_car_fees",
+          "ORDINAL_POSITION": "10",
+          "COLUMN_NAME": "explanation",
+          "COLUMN_TYPE": "text",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "费用适用条件、估算范围及计税方式说明；QUOTE待核价时必填"
+        },
+        {
+          "TABLE_NAME": "sys_car_fees",
+          "ORDINAL_POSITION": "11",
+          "COLUMN_NAME": "is_mandatory",
+          "COLUMN_TYPE": "tinyint(3) unsigned",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "1",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "是否必收（1:必收, 0:可选）；无费用记录不等于免费"
+        },
+        {
+          "TABLE_NAME": "sys_car_fees",
+          "ORDINAL_POSITION": "12",
+          "COLUMN_NAME": "sort_order",
+          "COLUMN_TYPE": "int(11)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "0",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "排序权重（数值越大越靠前，权重相同时按主键升序）"
+        },
+        {
+          "TABLE_NAME": "sys_car_fees",
+          "ORDINAL_POSITION": "13",
+          "COLUMN_NAME": "created_by",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "创建人ID，关联现有后台账号体系，由应用校验"
+        },
+        {
+          "TABLE_NAME": "sys_car_fees",
+          "ORDINAL_POSITION": "14",
+          "COLUMN_NAME": "updated_by",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "最后更新人ID，关联现有后台账号体系，由应用校验"
+        },
+        {
+          "TABLE_NAME": "sys_car_fees",
+          "ORDINAL_POSITION": "15",
+          "COLUMN_NAME": "created_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "CURRENT_TIMESTAMP(3)",
+          "EXTRA": "DEFAULT_GENERATED",
+          "COLUMN_COMMENT": "创建时间，UTC时间，精确到毫秒"
+        },
+        {
+          "TABLE_NAME": "sys_car_fees",
+          "ORDINAL_POSITION": "16",
+          "COLUMN_NAME": "updated_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "CURRENT_TIMESTAMP(3)",
+          "EXTRA": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP(3)",
+          "COLUMN_COMMENT": "最后更新时间，UTC时间，精确到毫秒"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "fee_id"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_car_fee_car_order",
+          "unique": false,
+          "columns": [
+            "car_id",
+            "sort_order",
+            "fee_id"
+          ]
+        },
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "fee_id"
+          ]
+        }
+      ],
+      "generated": []
+    },
+    {
+      "name": "sys_car_images",
+      "label": "车辆图片",
+      "group": "车辆主档与附件",
+      "comment": "车辆图片；数据库保证每车最多一张主图",
+      "columns": [
+        {
+          "TABLE_NAME": "sys_car_images",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "image_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "车辆图片主键ID"
+        },
+        {
+          "TABLE_NAME": "sys_car_images",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "车辆ID，关联sys_cars.car_id"
+        },
+        {
+          "TABLE_NAME": "sys_car_images",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "image_type",
+          "COLUMN_TYPE": "enum('EXTERIOR','INTERIOR','DETAIL','DAMAGE','OTHER')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "图片分类（EXTERIOR:外观, INTERIOR:内饰, DETAIL:细节, DAMAGE:损伤, OTHER:其他）"
+        },
+        {
+          "TABLE_NAME": "sys_car_images",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "original_storage_key",
+          "COLUMN_TYPE": "varchar(512)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "原图对象存储键；不存二进制或会过期的签名URL"
+        },
+        {
+          "TABLE_NAME": "sys_car_images",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "display_storage_key",
+          "COLUMN_TYPE": "varchar(512)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "压缩展示图对象存储键，用于详情图库"
+        },
+        {
+          "TABLE_NAME": "sys_car_images",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "thumbnail_storage_key",
+          "COLUMN_TYPE": "varchar(512)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "缩略图对象存储键，用于车辆列表和图库预览"
+        },
+        {
+          "TABLE_NAME": "sys_car_images",
+          "ORDINAL_POSITION": "7",
+          "COLUMN_NAME": "caption",
+          "COLUMN_TYPE": "varchar(255)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "图片说明文字，可为空"
+        },
+        {
+          "TABLE_NAME": "sys_car_images",
+          "ORDINAL_POSITION": "8",
+          "COLUMN_NAME": "sort_order",
+          "COLUMN_TYPE": "int(11)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "0",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "排序权重（数值越大越靠前，权重相同时按主键升序）"
+        },
+        {
+          "TABLE_NAME": "sys_car_images",
+          "ORDINAL_POSITION": "9",
+          "COLUMN_NAME": "is_cover",
+          "COLUMN_TYPE": "tinyint(3) unsigned",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "0",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "是否主图（1:是, 0:否）；数据库限制每辆车最多一张主图"
+        },
+        {
+          "TABLE_NAME": "sys_car_images",
+          "ORDINAL_POSITION": "10",
+          "COLUMN_NAME": "cover_car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "STORED GENERATED",
+          "COLUMN_COMMENT": "主图唯一性生成列；主图时取car_id，非主图为NULL；不可手工写入"
+        },
+        {
+          "TABLE_NAME": "sys_car_images",
+          "ORDINAL_POSITION": "11",
+          "COLUMN_NAME": "created_by",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "创建人ID，关联现有后台账号体系，由应用校验"
+        },
+        {
+          "TABLE_NAME": "sys_car_images",
+          "ORDINAL_POSITION": "12",
+          "COLUMN_NAME": "created_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "CURRENT_TIMESTAMP(3)",
+          "EXTRA": "DEFAULT_GENERATED",
+          "COLUMN_COMMENT": "创建时间，UTC时间，精确到毫秒"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "image_id"
+          ]
+        },
+        {
+          "name": "uk_car_image_one_cover",
+          "columns": [
+            "cover_car_id"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_car_image_order",
+          "unique": false,
+          "columns": [
+            "car_id",
+            "sort_order",
+            "image_id"
+          ]
+        },
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "image_id"
+          ]
+        },
+        {
+          "name": "uk_car_image_one_cover",
+          "unique": true,
+          "columns": [
+            "cover_car_id"
+          ]
+        }
+      ],
+      "generated": [
+        {
+          "TABLE_NAME": "sys_car_images",
+          "COLUMN_NAME": "cover_car_id",
+          "GENERATION_EXPRESSION": "(case when (`is_cover` = 1) then `car_id` else NULL end)"
+        }
+      ]
+    },
+    {
+      "name": "sys_car_inspection_reports",
+      "label": "检测报告",
+      "group": "车辆主档与附件",
+      "comment": "检测报告历史；每车最多一份当前报告",
+      "columns": [
+        {
+          "TABLE_NAME": "sys_car_inspection_reports",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "report_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "检测报告主键ID"
+        },
+        {
+          "TABLE_NAME": "sys_car_inspection_reports",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "车辆ID，关联sys_cars.car_id"
+        },
+        {
+          "TABLE_NAME": "sys_car_inspection_reports",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "report_name",
+          "COLUMN_TYPE": "varchar(200)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "检测报告名称"
+        },
+        {
+          "TABLE_NAME": "sys_car_inspection_reports",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "inspector_name",
+          "COLUMN_TYPE": "varchar(200)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "检测人或检测机构名称；不是登记或适销证书信息"
+        },
+        {
+          "TABLE_NAME": "sys_car_inspection_reports",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "inspected_on",
+          "COLUMN_TYPE": "date",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "检测日期，日历日期，不做时区换算；未知为NULL"
+        },
+        {
+          "TABLE_NAME": "sys_car_inspection_reports",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "summary",
+          "COLUMN_TYPE": "text",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "检测报告摘要，用于详情展示"
+        },
+        {
+          "TABLE_NAME": "sys_car_inspection_reports",
+          "ORDINAL_POSITION": "7",
+          "COLUMN_NAME": "report_storage_key",
+          "COLUMN_TYPE": "varchar(512)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "检测报告文件对象存储键，不存会过期的签名URL"
+        },
+        {
+          "TABLE_NAME": "sys_car_inspection_reports",
+          "ORDINAL_POSITION": "8",
+          "COLUMN_NAME": "mime_type",
+          "COLUMN_TYPE": "varchar(64)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "文件MIME类型，如image/jpeg或application/pdf"
+        },
+        {
+          "TABLE_NAME": "sys_car_inspection_reports",
+          "ORDINAL_POSITION": "9",
+          "COLUMN_NAME": "file_size_bytes",
+          "COLUMN_TYPE": "bigint(20)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "文件大小，单位字节；未知为NULL"
+        },
+        {
+          "TABLE_NAME": "sys_car_inspection_reports",
+          "ORDINAL_POSITION": "10",
+          "COLUMN_NAME": "is_current",
+          "COLUMN_TYPE": "tinyint(3) unsigned",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "0",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "是否当前公开报告（1:是, 0:否）；历史报告保留在后台"
+        },
+        {
+          "TABLE_NAME": "sys_car_inspection_reports",
+          "ORDINAL_POSITION": "11",
+          "COLUMN_NAME": "current_car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "STORED GENERATED",
+          "COLUMN_COMMENT": "当前报告唯一性生成列；当前报告时取car_id，否则为NULL；不可手工写入"
+        },
+        {
+          "TABLE_NAME": "sys_car_inspection_reports",
+          "ORDINAL_POSITION": "12",
+          "COLUMN_NAME": "created_by",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "创建人ID，关联现有后台账号体系，由应用校验"
+        },
+        {
+          "TABLE_NAME": "sys_car_inspection_reports",
+          "ORDINAL_POSITION": "13",
+          "COLUMN_NAME": "created_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "CURRENT_TIMESTAMP(3)",
+          "EXTRA": "DEFAULT_GENERATED",
+          "COLUMN_COMMENT": "创建时间，UTC时间，精确到毫秒"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "report_id"
+          ]
+        },
+        {
+          "name": "uk_car_report_one_current",
+          "columns": [
+            "current_car_id"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_car_report_car_time",
+          "unique": false,
+          "columns": [
+            "car_id",
+            "created_at",
+            "report_id"
+          ]
+        },
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "report_id"
+          ]
+        },
+        {
+          "name": "uk_car_report_one_current",
+          "unique": true,
+          "columns": [
+            "current_car_id"
+          ]
+        }
+      ],
+      "generated": [
+        {
+          "TABLE_NAME": "sys_car_inspection_reports",
+          "COLUMN_NAME": "current_car_id",
+          "GENERATION_EXPRESSION": "(case when (`is_current` = 1) then `car_id` else NULL end)"
+        }
+      ]
+    },
+    {
+      "name": "sys_car_manufacturers",
+      "label": "汽车制造商",
+      "group": "基础字典",
+      "comment": "汽车制造商字典表",
+      "columns": [
+        {
+          "TABLE_NAME": "sys_car_manufacturers",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "manufacturer_id",
+          "COLUMN_TYPE": "int(11)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "auto_increment",
+          "COLUMN_COMMENT": "制造商主键ID"
+        },
+        {
+          "TABLE_NAME": "sys_car_manufacturers",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "manufacturer_name_cn",
+          "COLUMN_TYPE": "varchar(100)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "制造商中文名称"
+        },
+        {
+          "TABLE_NAME": "sys_car_manufacturers",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "manufacturer_name_en",
+          "COLUMN_TYPE": "varchar(100)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "制造商英文名称"
+        },
+        {
+          "TABLE_NAME": "sys_car_manufacturers",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "first_letter",
+          "COLUMN_TYPE": "char(1)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "拼音或英文首字母（用于前端A-Z索引）"
+        },
+        {
+          "TABLE_NAME": "sys_car_manufacturers",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "country_code_alpha3",
+          "COLUMN_TYPE": "varchar(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "所属国家ISO三字码，关联sys_countries.country_code_alpha3；不是车辆所在地"
+        },
+        {
+          "TABLE_NAME": "sys_car_manufacturers",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "logo_url",
+          "COLUMN_TYPE": "varchar(255)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "制造商Logo图片URL"
+        },
+        {
+          "TABLE_NAME": "sys_car_manufacturers",
+          "ORDINAL_POSITION": "7",
+          "COLUMN_NAME": "sort_order",
+          "COLUMN_TYPE": "int(11)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "0",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "排序权重（数值越大越靠前，权重相同时按主键升序）"
+        },
+        {
+          "TABLE_NAME": "sys_car_manufacturers",
+          "ORDINAL_POSITION": "8",
+          "COLUMN_NAME": "status",
+          "COLUMN_TYPE": "tinyint(1)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "1",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "状态（1:启用, 0:禁用）"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "manufacturer_id"
+          ]
+        },
+        {
+          "name": "uk_manufacturer_name_cn",
+          "columns": [
+            "manufacturer_name_cn"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_manufacturer_country_code",
+          "unique": false,
+          "columns": [
+            "country_code_alpha3"
+          ]
+        },
+        {
+          "name": "idx_manufacturer_first_letter",
+          "unique": false,
+          "columns": [
+            "first_letter"
+          ]
+        },
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "manufacturer_id"
+          ]
+        },
+        {
+          "name": "uk_manufacturer_name_cn",
+          "unique": true,
+          "columns": [
+            "manufacturer_name_cn"
+          ]
+        }
+      ],
+      "generated": []
+    },
+    {
+      "name": "sys_car_sales",
+      "label": "当前销售配置",
+      "group": "销售与轮次",
+      "comment": "当前销售方式与发布设置，不承载竞价流水",
+      "columns": [
+        {
+          "TABLE_NAME": "sys_car_sales",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "车辆ID，同时作为本表主键；每车只保存一行当前销售设置"
+        },
+        {
+          "TABLE_NAME": "sys_car_sales",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "sale_mode",
+          "COLUMN_TYPE": "enum('AUCTION','REQUEST','FIXEDPRICE','UNAVAILABLE')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "AUCTION",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "当前销售方式（AUCTION:拍卖, REQUEST:可询价, FIXEDPRICE(一口价),UNAVAILABLE:暂不销售），同车只能有一个值"
+        },
+        {
+          "TABLE_NAME": "sys_car_sales",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "publish_status",
+          "COLUMN_TYPE": "enum('DRAFT','PUBLISHED','WITHDRAWN','ARCHIVED','LOCKED')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": "DRAFT",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "发布状态：草稿、已发布、已下架、已归档、成交已锁定；付款后保持锁定，取消或退款回草稿"
+        },
+        {
+          "TABLE_NAME": "sys_car_sales",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "fixed_price",
+          "COLUMN_TYPE": "decimal(18,3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "标价（拍卖价/一口价/参考价），积分单位，三位小数，必须大于0"
+        },
+        {
+          "TABLE_NAME": "sys_car_sales",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "currency_code",
+          "COLUMN_TYPE": "char(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "金额币种ISO三字码，如USD；应用验证实际支持币种及小数位"
+        },
+        {
+          "TABLE_NAME": "sys_car_sales",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "price_explanation",
+          "COLUMN_TYPE": "text",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "公开价格口径说明，包括含税范围和另收费项；发布前必填，报名之前可见"
+        },
+        {
+          "TABLE_NAME": "sys_car_sales",
+          "ORDINAL_POSITION": "7",
+          "COLUMN_NAME": "transport_tax_explanation",
+          "COLUMN_TYPE": "text",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "公开运输及税费说明；发布前必填，不包含车辆所在地或交付地点字段"
+        },
+        {
+          "TABLE_NAME": "sys_car_sales",
+          "ORDINAL_POSITION": "8",
+          "COLUMN_NAME": "published_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "发布时间，UTC时间，精确到毫秒；已发布时必填"
+        },
+        {
+          "TABLE_NAME": "sys_car_sales",
+          "ORDINAL_POSITION": "9",
+          "COLUMN_NAME": "created_by",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "创建人ID，关联现有后台账号体系，由应用校验"
+        },
+        {
+          "TABLE_NAME": "sys_car_sales",
+          "ORDINAL_POSITION": "10",
+          "COLUMN_NAME": "updated_by",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "最后更新人ID，关联现有后台账号体系，由应用校验"
+        },
+        {
+          "TABLE_NAME": "sys_car_sales",
+          "ORDINAL_POSITION": "11",
+          "COLUMN_NAME": "created_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "CURRENT_TIMESTAMP(3)",
+          "EXTRA": "DEFAULT_GENERATED",
+          "COLUMN_COMMENT": "创建时间，UTC时间，精确到毫秒"
+        },
+        {
+          "TABLE_NAME": "sys_car_sales",
+          "ORDINAL_POSITION": "12",
+          "COLUMN_NAME": "updated_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "CURRENT_TIMESTAMP(3)",
+          "EXTRA": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP(3)",
+          "COLUMN_COMMENT": "最后更新时间，UTC时间，精确到毫秒"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "car_id"
+          ]
+        },
+        {
+          "name": "uk_car_sale_car_currency",
+          "columns": [
+            "car_id",
+            "currency_code"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_car_sale_direct_price",
+          "unique": false,
+          "columns": [
+            "publish_status",
+            "sale_mode",
+            "currency_code",
+            "fixed_price",
+            "car_id"
+          ]
+        },
+        {
+          "name": "idx_car_sale_public",
+          "unique": false,
+          "columns": [
+            "publish_status",
+            "sale_mode",
+            "published_at",
+            "car_id"
+          ]
+        },
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "car_id"
+          ]
+        },
+        {
+          "name": "uk_car_sale_car_currency",
+          "unique": true,
+          "columns": [
+            "car_id",
+            "currency_code"
+          ]
+        }
+      ],
+      "generated": []
+    },
+    {
+      "name": "sys_car_translations",
+      "label": "车辆公开内容译文",
+      "group": "车辆主档与附件",
+      "comment": "车辆公开内容译文，不承载内部价格或客户自由输入",
+      "columns": [
+        {
+          "TABLE_NAME": "sys_car_translations",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "translation_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "译文UUID，由应用生成"
+        },
+        {
+          "TABLE_NAME": "sys_car_translations",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "所属车辆UUID，所有写入先锁车辆并维护聚合版本"
+        },
+        {
+          "TABLE_NAME": "sys_car_translations",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "target_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "原文所属车辆或子项UUID，由应用校验所属关系"
+        },
+        {
+          "TABLE_NAME": "sys_car_translations",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "field_key",
+          "COLUMN_TYPE": "varchar(40)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "公开可翻译字段白名单编码"
+        },
+        {
+          "TABLE_NAME": "sys_car_translations",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "language_code",
+          "COLUMN_TYPE": "varchar(2)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "目标语言en/fr/ar/es"
+        },
+        {
+          "TABLE_NAME": "sys_car_translations",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "source_text",
+          "COLUMN_TYPE": "text",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "生成或人工确认时的原文快照；与当前原文不同则不可展示"
+        },
+        {
+          "TABLE_NAME": "sys_car_translations",
+          "ORDINAL_POSITION": "7",
+          "COLUMN_NAME": "translated_text",
+          "COLUMN_TYPE": "text",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "译文，前台按纯文本处理"
+        },
+        {
+          "TABLE_NAME": "sys_car_translations",
+          "ORDINAL_POSITION": "8",
+          "COLUMN_NAME": "origin",
+          "COLUMN_TYPE": "varchar(8)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "MACHINE机器生成或MANUAL人工修订"
+        },
+        {
+          "TABLE_NAME": "sys_car_translations",
+          "ORDINAL_POSITION": "9",
+          "COLUMN_NAME": "updated_by",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "发起生成或修订的真实员工，由应用校验"
+        },
+        {
+          "TABLE_NAME": "sys_car_translations",
+          "ORDINAL_POSITION": "10",
+          "COLUMN_NAME": "updated_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "服务器UTC毫秒时间"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "translation_id"
+          ]
+        },
+        {
+          "name": "uk_car_translation_target_language",
+          "columns": [
+            "car_id",
+            "target_id",
+            "field_key",
+            "language_code"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "translation_id"
+          ]
+        },
+        {
+          "name": "uk_car_translation_target_language",
+          "unique": true,
+          "columns": [
+            "car_id",
+            "target_id",
+            "field_key",
+            "language_code"
+          ]
+        }
+      ],
+      "generated": []
+    },
+    {
+      "name": "sys_cars",
+      "label": "车辆主档",
+      "group": "车辆主档与附件",
+      "comment": "车辆主档与可筛选属性",
+      "columns": [
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "car_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "车辆主键ID"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "car_no",
+          "COLUMN_TYPE": "varchar(40)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "内部车辆编号或库存编号，业务唯一；不等同于车架号"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "chassis_no",
+          "COLUMN_TYPE": "varchar(64)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "车架号；未知为NULL，不使用VIN的固定17位校验"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "brand_id",
+          "COLUMN_TYPE": "int(11)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "品牌ID，关联sys_car_brands.brand_id；INT有符号，与现有品牌主键一致"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "manufacturer_id",
+          "COLUMN_TYPE": "int(11)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "实际制造商ID，关联sys_car_manufacturers.manufacturer_id；未知为NULL"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "model_name",
+          "COLUMN_TYPE": "varchar(120)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "车型名称，直接录入并统一写法，如COROLLA；不建立车型字典"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "7",
+          "COLUMN_NAME": "production_year",
+          "COLUMN_TYPE": "smallint(5) unsigned",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "生产年份，不等同于款型年或首次登记年；未知为NULL"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "8",
+          "COLUMN_NAME": "first_registration_year",
+          "COLUMN_TYPE": "smallint(5) unsigned",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "首次登记年份；未知为NULL，不从生产年份推算"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "9",
+          "COLUMN_NAME": "first_registration_month",
+          "COLUMN_TYPE": "tinyint(3) unsigned",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "首次登记月份，范围1至12；未知为NULL，有值时必须有登记年份"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "10",
+          "COLUMN_NAME": "first_registration_day",
+          "COLUMN_TYPE": "tinyint(3) unsigned",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "首次登记日，按实际月天数及闰年校验；未知为NULL，不自动补1日"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "11",
+          "COLUMN_NAME": "odometer_value",
+          "COLUMN_TYPE": "decimal(12,1)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "原始里程表读数，非负；未知为NULL，不以0代替未知"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "12",
+          "COLUMN_NAME": "odometer_unit",
+          "COLUMN_TYPE": "enum('KM','MI')",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "里程原始单位（KM:公里, MI:英里）；须与读数同时有值或同时为空"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "13",
+          "COLUMN_NAME": "odometer_km",
+          "COLUMN_TYPE": "decimal(16,3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "MUL",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "STORED GENERATED",
+          "COLUMN_COMMENT": "统一公里读数生成列；英里乘1.609344并保留三位小数，用于筛选，不可手工写入"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "14",
+          "COLUMN_NAME": "odometer_status",
+          "COLUMN_TYPE": "enum('ACTUAL','NOT_ACTUAL','EXCEEDS_LIMIT','UNKNOWN')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "UNKNOWN",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "里程读数性质（ACTUAL:实际读数, NOT_ACTUAL:非实际读数, EXCEEDS_LIMIT:超机械量程, UNKNOWN:未知）；不构成里程保证"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "15",
+          "COLUMN_NAME": "odometer_source",
+          "COLUMN_TYPE": "enum('DASHBOARD','INSPECTION_REPORT','SERVICE_RECORD','SELLER','OTHER','UNKNOWN')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "UNKNOWN",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "里程来源（DASHBOARD:仪表, INSPECTION_REPORT:检测报告, SERVICE_RECORD:保养记录, SELLER:卖方, OTHER:其他, UNKNOWN:未知）"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "16",
+          "COLUMN_NAME": "odometer_note",
+          "COLUMN_TYPE": "varchar(1000)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "里程来源、可信度或仪表异常的补充说明"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "17",
+          "COLUMN_NAME": "engine_cc",
+          "COLUMN_TYPE": "int(10) unsigned",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "发动机排量，单位cc，必须大于0；纯电或未知为NULL"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "18",
+          "COLUMN_NAME": "fuel_type",
+          "COLUMN_TYPE": "enum('GASOLINE','DIESEL','HEV','PHEV','BEV','REEV','LPG','CNG','FCEV','OTHER','UNKNOWN')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "UNKNOWN",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "燃料（GASOLINE:汽油, DIESEL:柴油, HEV:混合动力, PHEV:插混, BEV:纯电, REEV:增程, LPG:液化气, CNG:天然气, FCEV:燃料电池, OTHER:其他, UNKNOWN:未知）"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "19",
+          "COLUMN_NAME": "transmission_type",
+          "COLUMN_TYPE": "enum('AT','MT','CVT','DCT','AMT','SINGLE_SPEED','OTHER','UNKNOWN')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "UNKNOWN",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "变速箱（AT:自动, MT:手动, CVT:无级, DCT:双离合, AMT:机械自动, SINGLE_SPEED:单速, OTHER:其他, UNKNOWN:未知）"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "20",
+          "COLUMN_NAME": "steering_position",
+          "COLUMN_TYPE": "enum('LHD','RHD','OTHER','UNKNOWN')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "UNKNOWN",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "方向盘位置（LHD:左舵, RHD:右舵, OTHER:其他, UNKNOWN:未知）"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "21",
+          "COLUMN_NAME": "drive_type",
+          "COLUMN_TYPE": "enum('FWD','RWD','AWD','FOUR_WD','TWO_WD','OTHER','UNKNOWN')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "UNKNOWN",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "驱动方式（FWD:前驱, RWD:后驱, AWD:全轮驱动, FOUR_WD:四驱, TWO_WD:仅知两驱, OTHER:其他, UNKNOWN:未知）"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "22",
+          "COLUMN_NAME": "color_code",
+          "COLUMN_TYPE": "enum('WHITE','BLACK','SILVER','GRAY','RED','BLUE','GREEN','BROWN','BEIGE','GOLD','YELLOW','ORANGE','PURPLE','TWO_TONE','OTHER')",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "标准色固定枚举（WHITE白, BLACK黑, SILVER银, GRAY灰, RED红, BLUE蓝, GREEN绿, BROWN棕, BEIGE米, GOLD金, YELLOW黄, ORANGE橙, PURPLE紫, TWO_TONE双色, OTHER其他）；未知为NULL，无颜色字典"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "23",
+          "COLUMN_NAME": "color_description",
+          "COLUMN_TYPE": "varchar(100)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "原厂色名或双色等补充说明，用于详情展示"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "24",
+          "COLUMN_NAME": "run_status",
+          "COLUMN_TYPE": "enum('RUN_AND_DRIVE','STARTS_ONLY','NON_RUNNING','UNTESTED','UNKNOWN')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "UNKNOWN",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "运行状态（RUN_AND_DRIVE:检查时可启动并自行移动, STARTS_ONLY:仅能启动, NON_RUNNING:不能运行, UNTESTED:未检测, UNKNOWN:未知）；不等同于可上路"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "25",
+          "COLUMN_NAME": "run_status_checked_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "运行状态检查时间，UTC时间；未知为NULL"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "26",
+          "COLUMN_NAME": "run_status_note",
+          "COLUMN_TYPE": "varchar(1000)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "运行状态检查条件、异常及其他补充说明"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "27",
+          "COLUMN_NAME": "damage_assessment",
+          "COLUMN_TYPE": "enum('UNKNOWN','NO_REPORTED_DAMAGE','DAMAGE_REPORTED')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "UNKNOWN",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "损伤披露状态（UNKNOWN:未知, NO_REPORTED_DAMAGE:未报告损伤, DAMAGE_REPORTED:已报告损伤）；未报告损伤不等于无事故"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "28",
+          "COLUMN_NAME": "damage_description",
+          "COLUMN_TYPE": "text",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "损伤情况详细说明，与结构化损伤类型配合展示"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "29",
+          "COLUMN_NAME": "accident_description",
+          "COLUMN_TYPE": "text",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "事故情况文字说明；未知为NULL，不将空值视为无事故"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "30",
+          "COLUMN_NAME": "version",
+          "COLUMN_TYPE": "int(10) unsigned",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "1",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "车辆聚合版本号，初始为1；主表或子表变更均递增，用于乐观锁"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "31",
+          "COLUMN_NAME": "created_by",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "创建人ID，关联现有后台账号体系，由应用校验"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "32",
+          "COLUMN_NAME": "updated_by",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "最后更新人ID，关联现有后台账号体系，由应用校验"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "33",
+          "COLUMN_NAME": "created_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "CURRENT_TIMESTAMP(3)",
+          "EXTRA": "DEFAULT_GENERATED",
+          "COLUMN_COMMENT": "创建时间，UTC时间，精确到毫秒"
+        },
+        {
+          "TABLE_NAME": "sys_cars",
+          "ORDINAL_POSITION": "34",
+          "COLUMN_NAME": "updated_at",
+          "COLUMN_TYPE": "datetime(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "CURRENT_TIMESTAMP(3)",
+          "EXTRA": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP(3)",
+          "COLUMN_COMMENT": "最后更新时间，UTC时间，精确到毫秒"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "car_id"
+          ]
+        },
+        {
+          "name": "uk_car_no",
+          "columns": [
+            "car_no"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_car_brand_model_year",
+          "unique": false,
+          "columns": [
+            "brand_id",
+            "model_name",
+            "production_year",
+            "car_id"
+          ]
+        },
+        {
+          "name": "idx_car_chassis",
+          "unique": false,
+          "columns": [
+            "chassis_no"
+          ]
+        },
+        {
+          "name": "idx_car_manufacturer",
+          "unique": false,
+          "columns": [
+            "manufacturer_id",
+            "car_id"
+          ]
+        },
+        {
+          "name": "idx_car_mileage",
+          "unique": false,
+          "columns": [
+            "odometer_km",
+            "car_id"
+          ]
+        },
+        {
+          "name": "idx_car_year",
+          "unique": false,
+          "columns": [
+            "production_year",
+            "car_id"
+          ]
+        },
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "car_id"
+          ]
+        },
+        {
+          "name": "uk_car_no",
+          "unique": true,
+          "columns": [
+            "car_no"
+          ]
+        }
+      ],
+      "generated": [
+        {
+          "TABLE_NAME": "sys_cars",
+          "COLUMN_NAME": "odometer_km",
+          "GENERATION_EXPRESSION": "(case when (`odometer_unit` = _utf8mb4\\'KM\\') then `odometer_value` when (`odometer_unit` = _utf8mb4\\'MI\\') then round((`odometer_value` * 1.609344),3) else NULL end)"
+        }
+      ]
+    },
+    {
+      "name": "sys_countries",
+      "label": "国家地区",
+      "group": "基础字典",
+      "comment": "全世界国家与地区字典表",
+      "columns": [
+        {
+          "TABLE_NAME": "sys_countries",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "country_id",
+          "COLUMN_TYPE": "int(11)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "auto_increment",
+          "COLUMN_COMMENT": "主键ID"
+        },
+        {
+          "TABLE_NAME": "sys_countries",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "country_name_cn",
+          "COLUMN_TYPE": "varchar(100)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "国家/地区中文名称"
+        },
+        {
+          "TABLE_NAME": "sys_countries",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "country_name_en",
+          "COLUMN_TYPE": "varchar(100)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "国家/地区英文名称"
+        },
+        {
+          "TABLE_NAME": "sys_countries",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "country_code_alpha2",
+          "COLUMN_TYPE": "varchar(2)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "ISO二字码"
+        },
+        {
+          "TABLE_NAME": "sys_countries",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "country_code_alpha3",
+          "COLUMN_TYPE": "varchar(3)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "ISO三字码"
+        },
+        {
+          "TABLE_NAME": "sys_countries",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "country_phone_code",
+          "COLUMN_TYPE": "varchar(10)",
+          "IS_NULLABLE": "YES",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "国际电话区号"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "country_id"
+          ]
+        },
+        {
+          "name": "uk_alpha2",
+          "columns": [
+            "country_code_alpha2"
+          ]
+        },
+        {
+          "name": "uk_alpha3",
+          "columns": [
+            "country_code_alpha3"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "country_id"
+          ]
+        },
+        {
+          "name": "uk_alpha2",
+          "unique": true,
+          "columns": [
+            "country_code_alpha2"
+          ]
+        },
+        {
+          "name": "uk_alpha3",
+          "unique": true,
+          "columns": [
+            "country_code_alpha3"
+          ]
+        }
+      ],
+      "generated": []
+    },
+    {
+      "name": "sys_users",
+      "label": "企业员工",
+      "group": "用户与员工",
+      "comment": "",
+      "columns": [
+        {
+          "TABLE_NAME": "sys_users",
+          "ORDINAL_POSITION": "1",
+          "COLUMN_NAME": "sys_user_id",
+          "COLUMN_TYPE": "char(36)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "PRI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": ""
+        },
+        {
+          "TABLE_NAME": "sys_users",
+          "ORDINAL_POSITION": "2",
+          "COLUMN_NAME": "sys_user_name",
+          "COLUMN_TYPE": "varchar(255)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "企业员工名称"
+        },
+        {
+          "TABLE_NAME": "sys_users",
+          "ORDINAL_POSITION": "3",
+          "COLUMN_NAME": "sys_user_account",
+          "COLUMN_TYPE": "varchar(255)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "UNI",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "企业员工账号"
+        },
+        {
+          "TABLE_NAME": "sys_users",
+          "ORDINAL_POSITION": "4",
+          "COLUMN_NAME": "sys_user_password",
+          "COLUMN_TYPE": "varchar(255)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "企业员工密码"
+        },
+        {
+          "TABLE_NAME": "sys_users",
+          "ORDINAL_POSITION": "5",
+          "COLUMN_NAME": "sys_user_phone",
+          "COLUMN_TYPE": "varchar(255)",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "企业员工手机号码"
+        },
+        {
+          "TABLE_NAME": "sys_users",
+          "ORDINAL_POSITION": "6",
+          "COLUMN_NAME": "sys_user_status",
+          "COLUMN_TYPE": "enum('REVIEW','NORMAL','FREEZE','LOGOUT')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "REVIEW",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "REVIEW(审核),NORMAL(正常),FREEZE(冻结),LOGOUT(注销)"
+        },
+        {
+          "TABLE_NAME": "sys_users",
+          "ORDINAL_POSITION": "7",
+          "COLUMN_NAME": "sys_user_type",
+          "COLUMN_TYPE": "enum('ADMIN','ORDINARY')",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": "ORDINARY",
+          "EXTRA": "",
+          "COLUMN_COMMENT": "ADMIN(超级管理员)，ORDINARY(普通账户)"
+        },
+        {
+          "TABLE_NAME": "sys_users",
+          "ORDINAL_POSITION": "8",
+          "COLUMN_NAME": "sys_user_ad_time",
+          "COLUMN_TYPE": "datetime",
+          "IS_NULLABLE": "NO",
+          "COLUMN_KEY": "",
+          "COLUMN_DEFAULT": null,
+          "EXTRA": "",
+          "COLUMN_COMMENT": "注册时间"
+        }
+      ],
+      "unique": [
+        {
+          "name": "PRIMARY",
+          "columns": [
+            "sys_user_id"
+          ]
+        },
+        {
+          "name": "uk_sys_users_account",
+          "columns": [
+            "sys_user_account"
+          ]
+        }
+      ],
+      "indexes": [
+        {
+          "name": "PRIMARY",
+          "unique": true,
+          "columns": [
+            "sys_user_id"
+          ]
+        },
+        {
+          "name": "uk_sys_users_account",
+          "unique": true,
+          "columns": [
+            "sys_user_account"
+          ]
+        }
+      ],
+      "generated": []
+    }
+  ],
+  "foreign": [
+    {
+      "id": "fk_matwo_car",
+      "child": "marketplace_auction_trade_work_orders",
+      "parent": "sys_cars",
+      "childColumns": [
+        "car_id"
+      ],
+      "parentColumns": [
+        "car_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_matwo_deposit_reference",
+      "child": "marketplace_auction_trade_work_orders",
+      "parent": "marketplace_auction_work_orders",
+      "childColumns": [
+        "deposit_work_order_id",
+        "user_id",
+        "car_id",
+        "auction_session_id"
+      ],
+      "parentColumns": [
+        "work_order_id",
+        "user_id",
+        "car_id",
+        "auction_session_id"
+      ],
+      "cardinality": "父记录 → 0..1 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": "复合外键，字段须成组匹配"
+    },
+    {
+      "id": "fk_matwo_processed_by",
+      "child": "marketplace_auction_trade_work_orders",
+      "parent": "sys_users",
+      "childColumns": [
+        "processed_by"
+      ],
+      "parentColumns": [
+        "sys_user_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": true,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_matwo_session_car",
+      "child": "marketplace_auction_trade_work_orders",
+      "parent": "sys_car_auction_settings",
+      "childColumns": [
+        "auction_session_id",
+        "car_id"
+      ],
+      "parentColumns": [
+        "auction_settings_id",
+        "car_id"
+      ],
+      "cardinality": "父记录 → 0..1 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": "复合外键，字段须成组匹配"
+    },
+    {
+      "id": "fk_matwo_user",
+      "child": "marketplace_auction_trade_work_orders",
+      "parent": "auction_users",
+      "childColumns": [
+        "user_id"
+      ],
+      "parentColumns": [
+        "user_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_mawo_car",
+      "child": "marketplace_auction_work_orders",
+      "parent": "sys_cars",
+      "childColumns": [
+        "car_id"
+      ],
+      "parentColumns": [
+        "car_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_mawo_expired_by",
+      "child": "marketplace_auction_work_orders",
+      "parent": "sys_users",
+      "childColumns": [
+        "expired_by"
+      ],
+      "parentColumns": [
+        "sys_user_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": true,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_mawo_session_car",
+      "child": "marketplace_auction_work_orders",
+      "parent": "sys_car_auction_settings",
+      "childColumns": [
+        "auction_session_id",
+        "car_id"
+      ],
+      "parentColumns": [
+        "auction_settings_id",
+        "car_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": "复合外键，字段须成组匹配"
+    },
+    {
+      "id": "fk_mawo_user",
+      "child": "marketplace_auction_work_orders",
+      "parent": "auction_users",
+      "childColumns": [
+        "user_id"
+      ],
+      "parentColumns": [
+        "user_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_mfpd_car",
+      "child": "marketplace_fixed_price_deposit_work_orders",
+      "parent": "sys_cars",
+      "childColumns": [
+        "car_id"
+      ],
+      "parentColumns": [
+        "car_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_mfpd_expired_by",
+      "child": "marketplace_fixed_price_deposit_work_orders",
+      "parent": "sys_users",
+      "childColumns": [
+        "expired_by"
+      ],
+      "parentColumns": [
+        "sys_user_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": true,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_mfpd_user",
+      "child": "marketplace_fixed_price_deposit_work_orders",
+      "parent": "auction_users",
+      "childColumns": [
+        "user_id"
+      ],
+      "parentColumns": [
+        "user_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_mfwo_car",
+      "child": "marketplace_fixed_price_work_orders",
+      "parent": "sys_cars",
+      "childColumns": [
+        "car_id"
+      ],
+      "parentColumns": [
+        "car_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_mfwo_deposit",
+      "child": "marketplace_fixed_price_work_orders",
+      "parent": "marketplace_fixed_price_deposit_work_orders",
+      "childColumns": [
+        "deposit_work_order_id",
+        "user_id",
+        "car_id"
+      ],
+      "parentColumns": [
+        "work_order_id",
+        "user_id",
+        "car_id"
+      ],
+      "cardinality": "父记录 → 0..1 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": "复合外键，字段须成组匹配"
+    },
+    {
+      "id": "fk_mfwo_processed_by",
+      "child": "marketplace_fixed_price_work_orders",
+      "parent": "sys_users",
+      "childColumns": [
+        "processed_by"
+      ],
+      "parentColumns": [
+        "sys_user_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": true,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_mfwo_user",
+      "child": "marketplace_fixed_price_work_orders",
+      "parent": "auction_users",
+      "childColumns": [
+        "user_id"
+      ],
+      "parentColumns": [
+        "user_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_miwo_assigned_staff",
+      "child": "marketplace_inquiry_work_orders",
+      "parent": "sys_users",
+      "childColumns": [
+        "assigned_staff_id"
+      ],
+      "parentColumns": [
+        "sys_user_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": true,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_miwo_car",
+      "child": "marketplace_inquiry_work_orders",
+      "parent": "sys_cars",
+      "childColumns": [
+        "car_id"
+      ],
+      "parentColumns": [
+        "car_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_miwo_closed_by",
+      "child": "marketplace_inquiry_work_orders",
+      "parent": "sys_users",
+      "childColumns": [
+        "closed_by"
+      ],
+      "parentColumns": [
+        "sys_user_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": true,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_miwo_user",
+      "child": "marketplace_inquiry_work_orders",
+      "parent": "auction_users",
+      "childColumns": [
+        "user_id"
+      ],
+      "parentColumns": [
+        "user_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_mpah_operator",
+      "child": "member_points_adjustment_history",
+      "parent": "sys_users",
+      "childColumns": [
+        "operator_id"
+      ],
+      "parentColumns": [
+        "sys_user_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_mpah_user",
+      "child": "member_points_adjustment_history",
+      "parent": "auction_users",
+      "childColumns": [
+        "user_id"
+      ],
+      "parentColumns": [
+        "user_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_car_auction_settings_currency",
+      "child": "sys_car_auction_settings",
+      "parent": "sys_car_sales",
+      "childColumns": [
+        "car_id",
+        "currency_code"
+      ],
+      "parentColumns": [
+        "car_id",
+        "currency_code"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": "复合外键，字段须成组匹配"
+    },
+    {
+      "id": "fk_car_brand_country",
+      "child": "sys_car_brands",
+      "parent": "sys_countries",
+      "childColumns": [
+        "country_code_alpha3"
+      ],
+      "parentColumns": [
+        "country_code_alpha3"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": true,
+      "deleteRule": "SET NULL",
+      "updateRule": "CASCADE",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_car_damage_car",
+      "child": "sys_car_damages",
+      "parent": "sys_cars",
+      "childColumns": [
+        "car_id"
+      ],
+      "parentColumns": [
+        "car_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_car_damage_type",
+      "child": "sys_car_damages",
+      "parent": "sys_car_damage_types",
+      "childColumns": [
+        "damage_type_id"
+      ],
+      "parentColumns": [
+        "damage_type_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_car_fee_listing",
+      "child": "sys_car_fees",
+      "parent": "sys_car_sales",
+      "childColumns": [
+        "car_id"
+      ],
+      "parentColumns": [
+        "car_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_car_image_car",
+      "child": "sys_car_images",
+      "parent": "sys_cars",
+      "childColumns": [
+        "car_id"
+      ],
+      "parentColumns": [
+        "car_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_car_report_car",
+      "child": "sys_car_inspection_reports",
+      "parent": "sys_cars",
+      "childColumns": [
+        "car_id"
+      ],
+      "parentColumns": [
+        "car_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_car_manufacturer_country",
+      "child": "sys_car_manufacturers",
+      "parent": "sys_countries",
+      "childColumns": [
+        "country_code_alpha3"
+      ],
+      "parentColumns": [
+        "country_code_alpha3"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": true,
+      "deleteRule": "SET NULL",
+      "updateRule": "CASCADE",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_car_sale_car",
+      "child": "sys_car_sales",
+      "parent": "sys_cars",
+      "childColumns": [
+        "car_id"
+      ],
+      "parentColumns": [
+        "car_id"
+      ],
+      "cardinality": "父记录 → 0..1 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_car_translation_car",
+      "child": "sys_car_translations",
+      "parent": "sys_cars",
+      "childColumns": [
+        "car_id"
+      ],
+      "parentColumns": [
+        "car_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": false,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_car_brand",
+      "child": "sys_cars",
+      "parent": "sys_car_brands",
+      "childColumns": [
+        "brand_id"
+      ],
+      "parentColumns": [
+        "brand_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": true,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    },
+    {
+      "id": "fk_car_manufacturer",
+      "child": "sys_cars",
+      "parent": "sys_car_manufacturers",
+      "childColumns": [
+        "manufacturer_id"
+      ],
+      "parentColumns": [
+        "manufacturer_id"
+      ],
+      "cardinality": "父记录 → 0..N 子记录",
+      "parentOptional": true,
+      "deleteRule": "NO ACTION",
+      "updateRule": "NO ACTION",
+      "evidence": "数据库外键",
+      "note": ""
+    }
+  ],
+  "logical": [
+    {
+      "child": "auction_users",
+      "childColumns": [
+        "user_country_code"
+      ],
+      "parent": "sys_countries",
+      "parentColumns": [
+        "country_code_alpha3"
+      ],
+      "note": "字段注释明确指向国家三字码，数据库未设置外键。"
+    },
+    {
+      "child": "invite_history",
+      "childColumns": [
+        "invite_user_id"
+      ],
+      "parent": "auction_users",
+      "parentColumns": [
+        "user_id"
+      ],
+      "note": "被邀请用户。invite_user_id 有唯一索引，每位被邀请用户最多一条记录；可为空。"
+    },
+    {
+      "child": "invite_history",
+      "childColumns": [
+        "invite_user_code"
+      ],
+      "parent": "auction_users",
+      "parentColumns": [
+        "user_invite_code"
+      ],
+      "note": "根据邀请码字段推断邀请人，需业务代码确认；字段长度不同，匹配还需检查排序规则。"
+    },
+    {
+      "child": "sys_cars",
+      "childColumns": [
+        "created_by"
+      ],
+      "parent": "sys_users",
+      "parentColumns": [
+        "sys_user_id"
+      ],
+      "note": "后台操作人逻辑关联，由字段注释及账号体系推断，需应用校验；未设置外键。"
+    },
+    {
+      "child": "sys_cars",
+      "childColumns": [
+        "updated_by"
+      ],
+      "parent": "sys_users",
+      "parentColumns": [
+        "sys_user_id"
+      ],
+      "note": "后台操作人逻辑关联，由字段注释及账号体系推断，需应用校验；未设置外键。"
+    },
+    {
+      "child": "sys_car_sales",
+      "childColumns": [
+        "created_by"
+      ],
+      "parent": "sys_users",
+      "parentColumns": [
+        "sys_user_id"
+      ],
+      "note": "后台操作人逻辑关联，由字段注释及账号体系推断，需应用校验；未设置外键。"
+    },
+    {
+      "child": "sys_car_sales",
+      "childColumns": [
+        "updated_by"
+      ],
+      "parent": "sys_users",
+      "parentColumns": [
+        "sys_user_id"
+      ],
+      "note": "后台操作人逻辑关联，由字段注释及账号体系推断，需应用校验；未设置外键。"
+    },
+    {
+      "child": "sys_car_auction_settings",
+      "childColumns": [
+        "updated_by"
+      ],
+      "parent": "sys_users",
+      "parentColumns": [
+        "sys_user_id"
+      ],
+      "note": "后台操作人逻辑关联，由字段注释及账号体系推断，需应用校验；未设置外键。"
+    },
+    {
+      "child": "sys_car_fees",
+      "childColumns": [
+        "created_by"
+      ],
+      "parent": "sys_users",
+      "parentColumns": [
+        "sys_user_id"
+      ],
+      "note": "后台操作人逻辑关联，由字段注释及账号体系推断，需应用校验；未设置外键。"
+    },
+    {
+      "child": "sys_car_fees",
+      "childColumns": [
+        "updated_by"
+      ],
+      "parent": "sys_users",
+      "parentColumns": [
+        "sys_user_id"
+      ],
+      "note": "后台操作人逻辑关联，由字段注释及账号体系推断，需应用校验；未设置外键。"
+    },
+    {
+      "child": "sys_car_images",
+      "childColumns": [
+        "created_by"
+      ],
+      "parent": "sys_users",
+      "parentColumns": [
+        "sys_user_id"
+      ],
+      "note": "后台操作人逻辑关联，由字段注释及账号体系推断，需应用校验；未设置外键。"
+    },
+    {
+      "child": "sys_car_inspection_reports",
+      "childColumns": [
+        "created_by"
+      ],
+      "parent": "sys_users",
+      "parentColumns": [
+        "sys_user_id"
+      ],
+      "note": "后台操作人逻辑关联，由字段注释及账号体系推断，需应用校验；未设置外键。"
+    },
+    {
+      "child": "sys_car_translations",
+      "childColumns": [
+        "updated_by"
+      ],
+      "parent": "sys_users",
+      "parentColumns": [
+        "sys_user_id"
+      ],
+      "note": "后台操作人逻辑关联，由字段注释及账号体系推断，需应用校验；未设置外键。"
+    }
+  ],
+  "views": [
+    {
+      "name": "v_public_vehicle",
+      "definition": "select `v`.`id` AS `id`,`v`.`vehicle_no` AS `vehicle_no`,`v`.`chassis_no` AS `chassis_no`,`v`.`brand_id` AS `brand_id`,`b`.`name` AS `brand_name`,`b`.`name_zh` AS `brand_name_zh`,`v`.`manufacturer_id` AS `manufacturer_id`,`mf`.`name` AS `manufacturer_name`,`mf`.`name_zh` AS `manufacturer_name_zh`,`v`.`model_name` AS `model_name`,`v`.`production_year` AS `production_year`,`v`.`first_registration_year` AS `first_registration_year`,`v`.`first_registration_month` AS `first_registration_month`,`v`.`first_registration_day` AS `first_registration_day`,`v`.`odometer_value` AS `odometer_value`,`v`.`odometer_unit` AS `odometer_unit`,`v`.`odometer_km` AS `odometer_km`,`v`.`odometer_status` AS `odometer_status`,`v`.`odometer_source` AS `odometer_source`,`v`.`odometer_note` AS `odometer_note`,`v`.`engine_cc` AS `engine_cc`,`v`.`fuel_type` AS `fuel_type`,`v`.`transmission_type` AS `transmission_type`,`v`.`steering_position` AS `steering_position`,`v`.`drive_type` AS `drive_type`,`v`.`color_code` AS `color_code`,`v`.`color_description` AS `color_description`,`v`.`run_status` AS `run_status`,`v`.`run_status_checked_at` AS `run_status_checked_at`,`v`.`run_status_note` AS `run_status_note`,`v`.`damage_assessment` AS `damage_assessment`,`v`.`damage_description` AS `damage_description`,`v`.`accident_description` AS `accident_description`,`l`.`sale_mode` AS `sale_mode`,`l`.`direct_price_type` AS `direct_price_type`,`l`.`fixed_price` AS `fixed_price`,`l`.`currency_code` AS `currency_code`,`l`.`price_explanation` AS `price_explanation`,`l`.`transport_tax_explanation` AS `transport_tax_explanation`,`l`.`published_at` AS `published_at`,`im`.`id` AS `cover_image_id`,`im`.`display_storage_key` AS `cover_display_key`,`im`.`thumbnail_storage_key` AS `cover_thumbnail_key` from ((((`auction`.`vehicle` `v` join `auction`.`vehicle_listing` `l` on((`l`.`vehicle_id` = `v`.`id`))) left join `auction`.`vehicle_brand` `b` on((`b`.`id` = `v`.`brand_id`))) left join `auction`.`vehicle_manufacturer` `mf` on((`mf`.`id` = `v`.`manufacturer_id`))) left join `auction`.`vehicle_image` `im` on((`im`.`cover_vehicle_id` = `v`.`id`))) where ((`l`.`publication_status` = 'PUBLISHED') and (`l`.`sale_mode` in ('AUCTION','DIRECT')))",
+      "dependencies": [
+        "vehicle",
+        "vehicle_brand",
+        "vehicle_image",
+        "vehicle_listing",
+        "vehicle_manufacturer"
+      ],
+      "missing": [
+        "vehicle",
+        "vehicle_brand",
+        "vehicle_image",
+        "vehicle_listing",
+        "vehicle_manufacturer"
+      ],
+      "security": "DEFINER",
+      "warning": "MySQL 1356，定义存在旧表依赖；依赖表重建后仍需核对字段、业务条件和 DEFINER 权限。"
+    },
+    {
+      "name": "v_public_vehicle_damage",
+      "definition": "select `d`.`vehicle_id` AS `vehicle_id`,`t`.`id` AS `damage_type_id`,`t`.`code` AS `damage_code`,`t`.`name_zh` AS `name_zh`,`t`.`name_en` AS `name_en`,`d`.`description` AS `description` from ((`auction`.`vehicle_damage` `d` join `auction`.`vehicle_damage_type` `t` on((`t`.`id` = `d`.`damage_type_id`))) join `auction`.`v_public_vehicle` `p` on((`p`.`id` = `d`.`vehicle_id`)))",
+      "dependencies": [
+        "v_public_vehicle",
+        "vehicle_damage",
+        "vehicle_damage_type"
+      ],
+      "missing": [
+        "vehicle_damage",
+        "vehicle_damage_type"
+      ],
+      "security": "DEFINER",
+      "warning": "MySQL 1356，定义存在旧表依赖；依赖表重建后仍需核对字段、业务条件和 DEFINER 权限。"
+    },
+    {
+      "name": "v_public_vehicle_fee",
+      "definition": "select `f`.`id` AS `id`,`f`.`vehicle_id` AS `vehicle_id`,`f`.`fee_type` AS `fee_type`,`f`.`fee_name` AS `fee_name`,`f`.`charge_type` AS `charge_type`,`f`.`amount` AS `amount`,`f`.`currency_code` AS `currency_code`,`f`.`rate_percent` AS `rate_percent`,`f`.`calculation_basis` AS `calculation_basis`,`f`.`explanation` AS `explanation`,`f`.`is_mandatory` AS `is_mandatory`,`f`.`sort_order` AS `sort_order` from (`auction`.`vehicle_fee_item` `f` join `auction`.`v_public_vehicle` `p` on((`p`.`id` = `f`.`vehicle_id`)))",
+      "dependencies": [
+        "v_public_vehicle",
+        "vehicle_fee_item"
+      ],
+      "missing": [
+        "vehicle_fee_item"
+      ],
+      "security": "DEFINER",
+      "warning": "MySQL 1356，定义存在旧表依赖；依赖表重建后仍需核对字段、业务条件和 DEFINER 权限。"
+    },
+    {
+      "name": "v_public_vehicle_image",
+      "definition": "select `im`.`id` AS `id`,`im`.`vehicle_id` AS `vehicle_id`,`im`.`image_type` AS `image_type`,`im`.`display_storage_key` AS `display_storage_key`,`im`.`thumbnail_storage_key` AS `thumbnail_storage_key`,`im`.`caption` AS `caption`,`im`.`sort_order` AS `sort_order`,`im`.`is_cover` AS `is_cover`,`im`.`mime_type` AS `mime_type`,`im`.`width_px` AS `width_px`,`im`.`height_px` AS `height_px` from (`auction`.`vehicle_image` `im` join `auction`.`v_public_vehicle` `p` on((`p`.`id` = `im`.`vehicle_id`)))",
+      "dependencies": [
+        "v_public_vehicle",
+        "vehicle_image"
+      ],
+      "missing": [
+        "vehicle_image"
+      ],
+      "security": "DEFINER",
+      "warning": "MySQL 1356，定义存在旧表依赖；依赖表重建后仍需核对字段、业务条件和 DEFINER 权限。"
+    },
+    {
+      "name": "v_public_vehicle_inspection_report",
+      "definition": "select `r`.`id` AS `id`,`r`.`vehicle_id` AS `vehicle_id`,`r`.`report_name` AS `report_name`,`r`.`inspector_name` AS `inspector_name`,`r`.`inspected_on` AS `inspected_on`,`r`.`summary` AS `summary`,`r`.`report_storage_key` AS `report_storage_key`,`r`.`mime_type` AS `mime_type`,`r`.`file_size_bytes` AS `file_size_bytes` from (`auction`.`vehicle_inspection_report` `r` join `auction`.`v_public_vehicle` `p` on((`p`.`id` = `r`.`vehicle_id`))) where (`r`.`is_current` = 1)",
+      "dependencies": [
+        "v_public_vehicle",
+        "vehicle_inspection_report"
+      ],
+      "missing": [
+        "vehicle_inspection_report"
+      ],
+      "security": "DEFINER",
+      "warning": "MySQL 1356，定义存在旧表依赖；依赖表重建后仍需核对字段、业务条件和 DEFINER 权限。"
+    }
+  ],
+  "notes": [
+    [
+      "车辆是业务中心",
+      "sys_cars 承载车辆主档，销售配置、图片、检测、损伤、译文以及各类工单均围绕车辆 ID 关联。sys_car_sales 的 car_id 同时是主键和外键，因此每车最多一份当前销售配置。"
+    ],
+    [
+      "拍卖轮次与保证金归属",
+      "参拍工单使用 (auction_session_id, car_id) 对应轮次，拍卖成交工单还通过 (deposit_work_order_id, user_id, car_id, auction_session_id) 指向同一份参拍保证金单，约束工单、用户、车辆与轮次一致。保证金状态及谁是获胜用户仍需要业务逻辑校验。"
+    ],
+    [
+      "拍卖成交一轮一单",
+      "marketplace_auction_trade_work_orders.auction_session_id 唯一，因此每轮最多一张成交工单。sys_car_auction_settings 用生成列 active_car_id 唯一限制每车最多一个生效轮次。"
+    ],
+    [
+      "直售锁定金与车款工单",
+      "直售车款通过 (deposit_work_order_id, user_id, car_id) 复合外键关联锁定金单，同时 deposit_work_order_id 单列唯一，每张锁定金单最多对应一张车款单。MEMBER_DEPOSIT 与 POINTS_GUARANTEE 的结算规则以字段注释和应用逻辑为准。"
+    ],
+    [
+      "活动状态下的唯一性",
+      "多表使用 CASE 生成列加 UNIQUE，在指定状态下限制活跃工单、锁定车辆或已成交车辆。该约束在各自表内成立，跨销售方式与跨表状态一致性还需事务及业务校验。"
+    ],
+    [
+      "车辆损伤是多对多",
+      "sys_car_damages 连接车辆与损伤类型，(car_id, damage_type_id) 唯一，同车同类型损伤最多一条。"
+    ],
+    [
+      "主图和当前报告是至多一条",
+      "cover_car_id 与 current_car_id 的生成列唯一约束保证每车至多一张主图、至多一份当前报告，并不强制每车一定存在主图或当前报告。"
+    ],
+    [
+      "两类用户分工",
+      "auction_users 是网站客户，sys_users 是企业员工。工单中的 user_id 指向客户，processed_by、expired_by、assigned_staff_id、closed_by 等员工字段有相应外键；车辆维护人员字段多为应用逻辑关联。"
+    ],
+    [
+      "翻译目标是多态关系",
+      "sys_car_translations.car_id 有车辆外键；target_id 按 field_key 指向车辆或子项，当前字段结构无法唯一确定其目标表，需要应用层白名单及归属检查。四字段唯一索引限制同车、同目标、同字段、同语言只保留一条。"
+    ],
+    [
+      "费用挂在销售配置上",
+      "sys_car_fees.car_id 的真实外键目标是 sys_car_sales.car_id。拍卖轮次的 (car_id, currency_code) 也通过复合外键对应销售配置，约束两者币种一致。"
+    ],
+    [
+      "删除与更新规则",
+      "34 条外键中，品牌和制造商关联国家的两条使用 UPDATE CASCADE / DELETE SET NULL；其余 32 条均为 NO ACTION。删除被引用的车辆、客户或工单通常会受到约束。"
+    ]
+  ],
+  "findings": [
+    [
+      "5 个公开视图存在失效依赖",
+      "定义仍引用 vehicle、vehicle_listing、vehicle_brand 等旧表名，这些对象不在当前 auction 表清单中。5 个视图均报告 1356，公开查询链路需修复。"
+    ],
+    [
+      "修复视图需要核对字段和销售模式",
+      "主视图包含 direct_price_type、publication_status 及 DIRECT 条件；当前销售表采用 publish_status、FIXEDPRICE，且没有 direct_price_type。图片视图还引用 mime_type、width_px、height_px，当前图片表未包含这些列。不能仅替换表名。"
+    ],
+    [
+      "未设外键的关联需要应用保证",
+      "邀请关系、客户国家、部分员工审计字段以及译文 target_id 依赖应用层校验。本报告已列出 13 条候选逻辑关联，均标明证据。"
+    ],
+    [
+      "表清单未显示竞价明细和完整积分流水",
+      "当前元数据未见独立的出价记录、通用积分充值或全量交易流水表。相关事实可能在外部系统或应用其他存储，现有 member_points_adjustment_history 的注释只覆盖人工调整。"
+    ]
+  ],
+  "counts": {
+    "tables": 21,
+    "views": 5,
+    "foreignKeys": 34,
+    "foreignColumns": 42,
+    "logical": 13,
+    "columns": 262,
+    "indexes": 98
+  },
+  "groups": {
+    "用户与员工": [
+      "auction_users",
+      "sys_users",
+      "invite_history",
+      "member_points_adjustment_history"
+    ],
+    "车辆主档与附件": [
+      "sys_cars",
+      "sys_car_images",
+      "sys_car_inspection_reports",
+      "sys_car_damages",
+      "sys_car_translations"
+    ],
+    "基础字典": [
+      "sys_countries",
+      "sys_car_brands",
+      "sys_car_manufacturers",
+      "sys_car_damage_types"
+    ],
+    "销售与轮次": [
+      "sys_car_sales",
+      "sys_car_auction_settings",
+      "sys_car_fees"
+    ],
+    "业务工单": [
+      "marketplace_auction_work_orders",
+      "marketplace_auction_trade_work_orders",
+      "marketplace_fixed_price_deposit_work_orders",
+      "marketplace_fixed_price_work_orders",
+      "marketplace_inquiry_work_orders"
+    ]
+  }
+}

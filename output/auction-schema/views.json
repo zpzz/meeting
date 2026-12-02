@@ -1,0 +1,90 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "| TABLE_NAME | VIEW_DEFINITION | IS_UPDATABLE | SECURITY_TYPE |\n|---|---|---|---|\n| v_public_vehicle | select `v`.`id` AS `id`,`v`.`vehicle_no` AS `vehicle_no`,`v`.`chassis_no` AS `chassis_no`,`v`.`brand_id` AS `brand_id`,`b`.`name` AS `brand_name`,`b`.`name_zh` AS `brand_name_zh`,`v`.`manufacturer_id` AS `manufacturer_id`,`mf`.`name` AS `manufacturer_name`,`mf`.`name_zh` AS `manufacturer_name_zh`,`v`.`model_name` AS `model_name`,`v`.`production_year` AS `production_year`,`v`.`first_registration_year` AS `first_registration_year`,`v`.`first_registration_month` AS `first_registration_month`,`v`.`first_registration_day` AS `first_registration_day`,`v`.`odometer_value` AS `odometer_value`,`v`.`odometer_unit` AS `odometer_unit`,`v`.`odometer_km` AS `odometer_km`,`v`.`odometer_status` AS `odometer_status`,`v`.`odometer_source` AS `odometer_source`,`v`.`odometer_note` AS `odometer_note`,`v`.`engine_cc` AS `engine_cc`,`v`.`fuel_type` AS `fuel_type`,`v`.`transmission_type` AS `transmission_type`,`v`.`steering_position` AS `steering_position`,`v`.`drive_type` AS `drive_type`,`v`.`color_code` AS `color_code`,`v`.`color_description` AS `color_description`,`v`.`run_status` AS `run_status`,`v`.`run_status_checked_at` AS `run_status_checked_at`,`v`.`run_status_note` AS `run_status_note`,`v`.`damage_assessment` AS `damage_assessment`,`v`.`damage_description` AS `damage_description`,`v`.`accident_description` AS `accident_description`,`l`.`sale_mode` AS `sale_mode`,`l`.`direct_price_type` AS `direct_price_type`,`l`.`fixed_price` AS `fixed_price`,`l`.`currency_code` AS `currency_code`,`l`.`price_explanation` AS `price_explanation`,`l`.`transport_tax_explanation` AS `transport_tax_explanation`,`l`.`published_at` AS `published_at`,`im`.`id` AS `cover_image_id`,`im`.`display_storage_key` AS `cover_display_key`,`im`.`thumbnail_storage_key` AS `cover_thumbnail_key` from ((((`auction`.`vehicle` `v` join `auction`.`vehicle_listing` `l` on((`l`.`vehicle_id` = `v`.`id`))) left join `auction`.`vehicle_brand` `b` on((`b`.`id` = `v`.`brand_id`))) left join `auction`.`vehicle_manufacturer` `mf` on((`mf`.`id` = `v`.`manufacturer_id`))) left join `auction`.`vehicle_image` `im` on((`im`.`cover_vehicle_id` = `v`.`id`))) where ((`l`.`publication_status` = 'PUBLISHED') and (`l`.`sale_mode` in ('AUCTION','DIRECT'))) | NO | DEFINER |\n| v_public_vehicle_damage | select `d`.`vehicle_id` AS `vehicle_id`,`t`.`id` AS `damage_type_id`,`t`.`code` AS `damage_code`,`t`.`name_zh` AS `name_zh`,`t`.`name_en` AS `name_en`,`d`.`description` AS `description` from ((`auction`.`vehicle_damage` `d` join `auction`.`vehicle_damage_type` `t` on((`t`.`id` = `d`.`damage_type_id`))) join `auction`.`v_public_vehicle` `p` on((`p`.`id` = `d`.`vehicle_id`))) | YES | DEFINER |\n| v_public_vehicle_fee | select `f`.`id` AS `id`,`f`.`vehicle_id` AS `vehicle_id`,`f`.`fee_type` AS `fee_type`,`f`.`fee_name` AS `fee_name`,`f`.`charge_type` AS `charge_type`,`f`.`amount` AS `amount`,`f`.`currency_code` AS `currency_code`,`f`.`rate_percent` AS `rate_percent`,`f`.`calculation_basis` AS `calculation_basis`,`f`.`explanation` AS `explanation`,`f`.`is_mandatory` AS `is_mandatory`,`f`.`sort_order` AS `sort_order` from (`auction`.`vehicle_fee_item` `f` join `auction`.`v_public_vehicle` `p` on((`p`.`id` = `f`.`vehicle_id`))) | YES | DEFINER |\n| v_public_vehicle_image | select `im`.`id` AS `id`,`im`.`vehicle_id` AS `vehicle_id`,`im`.`image_type` AS `image_type`,`im`.`display_storage_key` AS `display_storage_key`,`im`.`thumbnail_storage_key` AS `thumbnail_storage_key`,`im`.`caption` AS `caption`,`im`.`sort_order` AS `sort_order`,`im`.`is_cover` AS `is_cover`,`im`.`mime_type` AS `mime_type`,`im`.`width_px` AS `width_px`,`im`.`height_px` AS `height_px` from (`auction`.`vehicle_image` `im` join `auction`.`v_public_vehicle` `p` on((`p`.`id` = `im`.`vehicle_id`))) | YES | DEFINER |\n| v_public_vehicle_inspection_report | select `r`.`id` AS `id`,`r`.`vehicle_id` AS `vehicle_id`,`r`.`report_name` AS `report_name`,`r`.`inspector_name` AS `inspector_name`,`r`.`inspected_on` AS `inspected_on`,`r`.`summary` AS `summary`,`r`.`report_storage_key` AS `report_storage_key`,`r`.`mime_type` AS `mime_type`,`r`.`file_size_bytes` AS `file_size_bytes` from (`auction`.`vehicle_inspection_report` `r` join `auction`.`v_public_vehicle` `p` on((`p`.`id` = `r`.`vehicle_id`))) where (`r`.`is_current` = 1) | YES | DEFINER |\n(5 rows, 226ms)\n\nServer messages:\n- WARNING: View 'auction.v_public_vehicle' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them (code: 1356)\n- WARNING: View 'auction.v_public_vehicle_damage' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them (code: 1356)\n- WARNING: View 'auction.v_public_vehicle_fee' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them (code: 1356)\n- WARNING: View 'auction.v_public_vehicle_image' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them (code: 1356)\n- WARNING: View 'auction.v_public_vehicle_inspection_report' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them (code: 1356)"
+    }
+  ],
+  "structuredContent": {
+    "result": {
+      "columns": [
+        "TABLE_NAME",
+        "VIEW_DEFINITION",
+        "IS_UPDATABLE",
+        "SECURITY_TYPE"
+      ],
+      "column_types": [
+        "varchar",
+        "text",
+        "enum",
+        "varchar"
+      ],
+      "column_sortables": [],
+      "rows": [
+        [
+          "v_public_vehicle",
+          "select `v`.`id` AS `id`,`v`.`vehicle_no` AS `vehicle_no`,`v`.`chassis_no` AS `chassis_no`,`v`.`brand_id` AS `brand_id`,`b`.`name` AS `brand_name`,`b`.`name_zh` AS `brand_name_zh`,`v`.`manufacturer_id` AS `manufacturer_id`,`mf`.`name` AS `manufacturer_name`,`mf`.`name_zh` AS `manufacturer_name_zh`,`v`.`model_name` AS `model_name`,`v`.`production_year` AS `production_year`,`v`.`first_registration_year` AS `first_registration_year`,`v`.`first_registration_month` AS `first_registration_month`,`v`.`first_registration_day` AS `first_registration_day`,`v`.`odometer_value` AS `odometer_value`,`v`.`odometer_unit` AS `odometer_unit`,`v`.`odometer_km` AS `odometer_km`,`v`.`odometer_status` AS `odometer_status`,`v`.`odometer_source` AS `odometer_source`,`v`.`odometer_note` AS `odometer_note`,`v`.`engine_cc` AS `engine_cc`,`v`.`fuel_type` AS `fuel_type`,`v`.`transmission_type` AS `transmission_type`,`v`.`steering_position` AS `steering_position`,`v`.`drive_type` AS `drive_type`,`v`.`color_code` AS `color_code`,`v`.`color_description` AS `color_description`,`v`.`run_status` AS `run_status`,`v`.`run_status_checked_at` AS `run_status_checked_at`,`v`.`run_status_note` AS `run_status_note`,`v`.`damage_assessment` AS `damage_assessment`,`v`.`damage_description` AS `damage_description`,`v`.`accident_description` AS `accident_description`,`l`.`sale_mode` AS `sale_mode`,`l`.`direct_price_type` AS `direct_price_type`,`l`.`fixed_price` AS `fixed_price`,`l`.`currency_code` AS `currency_code`,`l`.`price_explanation` AS `price_explanation`,`l`.`transport_tax_explanation` AS `transport_tax_explanation`,`l`.`published_at` AS `published_at`,`im`.`id` AS `cover_image_id`,`im`.`display_storage_key` AS `cover_display_key`,`im`.`thumbnail_storage_key` AS `cover_thumbnail_key` from ((((`auction`.`vehicle` `v` join `auction`.`vehicle_listing` `l` on((`l`.`vehicle_id` = `v`.`id`))) left join `auction`.`vehicle_brand` `b` on((`b`.`id` = `v`.`brand_id`))) left join `auction`.`vehicle_manufacturer` `mf` on((`mf`.`id` = `v`.`manufacturer_id`))) left join `auction`.`vehicle_image` `im` on((`im`.`cover_vehicle_id` = `v`.`id`))) where ((`l`.`publication_status` = 'PUBLISHED') and (`l`.`sale_mode` in ('AUCTION','DIRECT')))",
+          "NO",
+          "DEFINER"
+        ],
+        [
+          "v_public_vehicle_damage",
+          "select `d`.`vehicle_id` AS `vehicle_id`,`t`.`id` AS `damage_type_id`,`t`.`code` AS `damage_code`,`t`.`name_zh` AS `name_zh`,`t`.`name_en` AS `name_en`,`d`.`description` AS `description` from ((`auction`.`vehicle_damage` `d` join `auction`.`vehicle_damage_type` `t` on((`t`.`id` = `d`.`damage_type_id`))) join `auction`.`v_public_vehicle` `p` on((`p`.`id` = `d`.`vehicle_id`)))",
+          "YES",
+          "DEFINER"
+        ],
+        [
+          "v_public_vehicle_fee",
+          "select `f`.`id` AS `id`,`f`.`vehicle_id` AS `vehicle_id`,`f`.`fee_type` AS `fee_type`,`f`.`fee_name` AS `fee_name`,`f`.`charge_type` AS `charge_type`,`f`.`amount` AS `amount`,`f`.`currency_code` AS `currency_code`,`f`.`rate_percent` AS `rate_percent`,`f`.`calculation_basis` AS `calculation_basis`,`f`.`explanation` AS `explanation`,`f`.`is_mandatory` AS `is_mandatory`,`f`.`sort_order` AS `sort_order` from (`auction`.`vehicle_fee_item` `f` join `auction`.`v_public_vehicle` `p` on((`p`.`id` = `f`.`vehicle_id`)))",
+          "YES",
+          "DEFINER"
+        ],
+        [
+          "v_public_vehicle_image",
+          "select `im`.`id` AS `id`,`im`.`vehicle_id` AS `vehicle_id`,`im`.`image_type` AS `image_type`,`im`.`display_storage_key` AS `display_storage_key`,`im`.`thumbnail_storage_key` AS `thumbnail_storage_key`,`im`.`caption` AS `caption`,`im`.`sort_order` AS `sort_order`,`im`.`is_cover` AS `is_cover`,`im`.`mime_type` AS `mime_type`,`im`.`width_px` AS `width_px`,`im`.`height_px` AS `height_px` from (`auction`.`vehicle_image` `im` join `auction`.`v_public_vehicle` `p` on((`p`.`id` = `im`.`vehicle_id`)))",
+          "YES",
+          "DEFINER"
+        ],
+        [
+          "v_public_vehicle_inspection_report",
+          "select `r`.`id` AS `id`,`r`.`vehicle_id` AS `vehicle_id`,`r`.`report_name` AS `report_name`,`r`.`inspector_name` AS `inspector_name`,`r`.`inspected_on` AS `inspected_on`,`r`.`summary` AS `summary`,`r`.`report_storage_key` AS `report_storage_key`,`r`.`mime_type` AS `mime_type`,`r`.`file_size_bytes` AS `file_size_bytes` from (`auction`.`vehicle_inspection_report` `r` join `auction`.`v_public_vehicle` `p` on((`p`.`id` = `r`.`vehicle_id`))) where (`r`.`is_current` = 1)",
+          "YES",
+          "DEFINER"
+        ]
+      ],
+      "affected_rows": 0,
+      "execution_time_ms": 226,
+      "truncated": false,
+      "session_id": null,
+      "has_more": false,
+      "messages": [
+        {
+          "severity": "Warning",
+          "message": "View 'auction.v_public_vehicle' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          "code": "1356"
+        },
+        {
+          "severity": "Warning",
+          "message": "View 'auction.v_public_vehicle_damage' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          "code": "1356"
+        },
+        {
+          "severity": "Warning",
+          "message": "View 'auction.v_public_vehicle_fee' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          "code": "1356"
+        },
+        {
+          "severity": "Warning",
+          "message": "View 'auction.v_public_vehicle_image' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          "code": "1356"
+        },
+        {
+          "severity": "Warning",
+          "message": "View 'auction.v_public_vehicle_inspection_report' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          "code": "1356"
+        }
+      ]
+    }
+  },
+  "isError": false
+}

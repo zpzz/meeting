@@ -1,0 +1,339 @@
+erDiagram
+    auction_users {
+        char user_id PK
+        bigint user_num
+        varchar google_subject
+        varchar user_email
+        varchar user_phone
+        varchar user_name
+        varchar user_country_code
+        enum user_status_code
+        varchar user_invite_code
+        int user_level
+        decimal user_exp_points
+        decimal user_points
+        decimal user_freeze_points
+        datetime profile_completed_at
+    }
+    invite_history {
+        char invite_id PK
+        char invite_user_id
+        varchar invite_user_code
+        tinyint invite_success
+    }
+    marketplace_auction_trade_work_orders {
+        char work_order_id PK
+        varchar work_order_no
+        char user_id FK
+        char car_id FK
+        char auction_session_id FK
+        char deposit_work_order_id FK
+        decimal total_points
+        enum status
+        datetime created_at
+        datetime updated_at
+        char processed_by FK
+        datetime processed_at
+        text remark
+        datetime paid_at
+        datetime cancelled_at
+        varchar cancellation_reason
+        datetime refunded_at
+        varchar refund_reason
+    }
+    marketplace_auction_work_orders {
+        char work_order_id PK
+        char user_id FK
+        char car_id FK
+        char auction_session_id FK
+        enum status
+        decimal deposit_points
+        datetime payment_deadline
+        datetime paid_at
+        datetime expired_at
+        char expired_by FK
+        varchar expiration_reason
+        varchar expiration_reason_code
+        datetime created_at
+        datetime updated_at
+        char active_user_id
+    }
+    marketplace_fixed_price_deposit_work_orders {
+        char work_order_id PK
+        char user_id FK
+        char car_id FK
+        enum lock_type
+        decimal deposit_points
+        decimal vehicle_price_points
+        decimal total_points
+        enum status
+        datetime payment_deadline
+        datetime paid_at
+        datetime lock_expires_at
+        datetime completed_at
+        datetime expired_at
+        char expired_by FK
+        varchar expiration_reason
+        varchar expiration_reason_code
+        datetime created_at
+        datetime updated_at
+        char active_user_id
+        char locked_car_id
+    }
+    marketplace_fixed_price_work_orders {
+        char work_order_id PK
+        char user_id FK
+        char car_id FK
+        enum status
+        datetime paid_at
+        datetime expired_at
+        varchar expiration_reason
+        varchar expiration_reason_code
+        datetime created_at
+        datetime updated_at
+        varchar work_order_no
+        char deposit_work_order_id FK
+        decimal total_points
+        datetime payment_deadline
+        datetime cancelled_at
+        varchar cancellation_reason
+        datetime refunded_at
+        varchar refund_reason
+        char processed_by FK
+        datetime processed_at
+        char locked_car_id
+    }
+    marketplace_inquiry_work_orders {
+        char work_order_id PK
+        char user_id FK
+        char car_id FK
+        enum status
+        varchar inquiry_content
+        char assigned_staff_id FK
+        text follow_up_note
+        datetime closed_at
+        char closed_by FK
+        varchar close_reason
+        varchar close_reason_code
+        varchar voucher_image_key
+        datetime created_at
+        datetime updated_at
+        char active_user_id
+        char traded_car_id
+    }
+    member_points_adjustment_history {
+        char history_id PK
+        char user_id FK
+        char operator_id FK
+        decimal delta
+        varchar voucher_image_url
+        datetime operated_at
+    }
+    sys_car_auction_settings {
+        char auction_settings_id PK
+        char car_id FK
+        tinyint is_active
+        decimal reserve_amount
+        decimal bid_increment
+        char currency_code FK
+        datetime auction_start_at
+        datetime auction_end_at
+        char updated_by
+        datetime updated_at
+        char active_car_id
+    }
+    sys_car_brands {
+        int brand_id PK
+        varchar brand_name_cn
+        varchar brand_name_en
+        char first_letter
+        varchar country_code_alpha3 FK
+        varchar logo_url
+        int sort_order
+        tinyint status
+    }
+    sys_car_damage_types {
+        int damage_type_id PK
+        varchar damage_code
+        varchar damage_type_name_cn
+        varchar damage_type_name_en
+        int sort_order
+        tinyint status
+    }
+    sys_car_damages {
+        char damage_id PK
+        char car_id FK
+        int damage_type_id FK
+        varchar description
+    }
+    sys_car_fees {
+        char fee_id PK
+        char car_id FK
+        enum fee_type
+        varchar fee_name
+        enum charge_type
+        decimal amount
+        char currency_code
+        decimal rate_percent
+        varchar calculation_basis
+        text explanation
+        tinyint is_mandatory
+        int sort_order
+        char created_by
+        char updated_by
+        datetime created_at
+        datetime updated_at
+    }
+    sys_car_images {
+        char image_id PK
+        char car_id FK
+        enum image_type
+        varchar original_storage_key
+        varchar display_storage_key
+        varchar thumbnail_storage_key
+        varchar caption
+        int sort_order
+        tinyint is_cover
+        char cover_car_id
+        char created_by
+        datetime created_at
+    }
+    sys_car_inspection_reports {
+        char report_id PK
+        char car_id FK
+        varchar report_name
+        varchar inspector_name
+        date inspected_on
+        text summary
+        varchar report_storage_key
+        varchar mime_type
+        bigint file_size_bytes
+        tinyint is_current
+        char current_car_id
+        char created_by
+        datetime created_at
+    }
+    sys_car_manufacturers {
+        int manufacturer_id PK
+        varchar manufacturer_name_cn
+        varchar manufacturer_name_en
+        char first_letter
+        varchar country_code_alpha3 FK
+        varchar logo_url
+        int sort_order
+        tinyint status
+    }
+    sys_car_sales {
+        char car_id PK
+        enum sale_mode
+        enum publish_status
+        decimal fixed_price
+        char currency_code
+        text price_explanation
+        text transport_tax_explanation
+        datetime published_at
+        char created_by
+        char updated_by
+        datetime created_at
+        datetime updated_at
+    }
+    sys_car_translations {
+        char translation_id PK
+        char car_id FK
+        char target_id
+        varchar field_key
+        varchar language_code
+        text source_text
+        text translated_text
+        varchar origin
+        char updated_by
+        datetime updated_at
+    }
+    sys_cars {
+        char car_id PK
+        varchar car_no
+        varchar chassis_no
+        int brand_id FK
+        int manufacturer_id FK
+        varchar model_name
+        smallint production_year
+        smallint first_registration_year
+        tinyint first_registration_month
+        tinyint first_registration_day
+        decimal odometer_value
+        enum odometer_unit
+        decimal odometer_km
+        enum odometer_status
+        enum odometer_source
+        varchar odometer_note
+        int engine_cc
+        enum fuel_type
+        enum transmission_type
+        enum steering_position
+        enum drive_type
+        enum color_code
+        varchar color_description
+        enum run_status
+        datetime run_status_checked_at
+        varchar run_status_note
+        enum damage_assessment
+        text damage_description
+        text accident_description
+        int version
+        char created_by
+        char updated_by
+        datetime created_at
+        datetime updated_at
+    }
+    sys_countries {
+        int country_id PK
+        varchar country_name_cn
+        varchar country_name_en
+        varchar country_code_alpha2
+        varchar country_code_alpha3
+        varchar country_phone_code
+    }
+    sys_users {
+        char sys_user_id PK
+        varchar sys_user_name
+        varchar sys_user_account
+        varchar sys_user_password
+        varchar sys_user_phone
+        enum sys_user_status
+        enum sys_user_type
+        datetime sys_user_ad_time
+    }
+    sys_cars ||--o{ marketplace_auction_trade_work_orders : "fk_matwo_car"
+    marketplace_auction_work_orders ||--o| marketplace_auction_trade_work_orders : "fk_matwo_deposit_reference"
+    sys_users o|--o{ marketplace_auction_trade_work_orders : "fk_matwo_processed_by"
+    sys_car_auction_settings ||--o| marketplace_auction_trade_work_orders : "fk_matwo_session_car"
+    auction_users ||--o{ marketplace_auction_trade_work_orders : "fk_matwo_user"
+    sys_cars ||--o{ marketplace_auction_work_orders : "fk_mawo_car"
+    sys_users o|--o{ marketplace_auction_work_orders : "fk_mawo_expired_by"
+    sys_car_auction_settings ||--o{ marketplace_auction_work_orders : "fk_mawo_session_car"
+    auction_users ||--o{ marketplace_auction_work_orders : "fk_mawo_user"
+    sys_cars ||--o{ marketplace_fixed_price_deposit_work_orders : "fk_mfpd_car"
+    sys_users o|--o{ marketplace_fixed_price_deposit_work_orders : "fk_mfpd_expired_by"
+    auction_users ||--o{ marketplace_fixed_price_deposit_work_orders : "fk_mfpd_user"
+    sys_cars ||--o{ marketplace_fixed_price_work_orders : "fk_mfwo_car"
+    marketplace_fixed_price_deposit_work_orders ||--o| marketplace_fixed_price_work_orders : "fk_mfwo_deposit"
+    sys_users o|--o{ marketplace_fixed_price_work_orders : "fk_mfwo_processed_by"
+    auction_users ||--o{ marketplace_fixed_price_work_orders : "fk_mfwo_user"
+    sys_users o|--o{ marketplace_inquiry_work_orders : "fk_miwo_assigned_staff"
+    sys_cars ||--o{ marketplace_inquiry_work_orders : "fk_miwo_car"
+    sys_users o|--o{ marketplace_inquiry_work_orders : "fk_miwo_closed_by"
+    auction_users ||--o{ marketplace_inquiry_work_orders : "fk_miwo_user"
+    sys_users ||--o{ member_points_adjustment_history : "fk_mpah_operator"
+    auction_users ||--o{ member_points_adjustment_history : "fk_mpah_user"
+    sys_car_sales ||--o{ sys_car_auction_settings : "fk_car_auction_settings_currency"
+    sys_countries o|--o{ sys_car_brands : "fk_car_brand_country"
+    sys_cars ||--o{ sys_car_damages : "fk_car_damage_car"
+    sys_car_damage_types ||--o{ sys_car_damages : "fk_car_damage_type"
+    sys_car_sales ||--o{ sys_car_fees : "fk_car_fee_listing"
+    sys_cars ||--o{ sys_car_images : "fk_car_image_car"
+    sys_cars ||--o{ sys_car_inspection_reports : "fk_car_report_car"
+    sys_countries o|--o{ sys_car_manufacturers : "fk_car_manufacturer_country"
+    sys_cars ||--o| sys_car_sales : "fk_car_sale_car"
+    sys_cars ||--o{ sys_car_translations : "fk_car_translation_car"
+    sys_car_brands o|--o{ sys_cars : "fk_car_brand"
+    sys_car_manufacturers o|--o{ sys_cars : "fk_car_manufacturer"

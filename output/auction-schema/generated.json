@@ -1,0 +1,108 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "| TABLE_NAME | COLUMN_NAME | GENERATION_EXPRESSION |\n|---|---|---|\n| marketplace_auction_work_orders | active_user_id | (case when (`status` in (_utf8mb4\\'PENDING_PAYMENT\\',_utf8mb4\\'PAID\\')) then `user_id` else NULL end) |\n| marketplace_fixed_price_deposit_work_orders | active_user_id | (case when (`status` in (_utf8mb4\\'PENDING_PAYMENT\\',_utf8mb4\\'PAID\\')) then `user_id` else NULL end) |\n| marketplace_fixed_price_deposit_work_orders | locked_car_id | (case when (`status` = _utf8mb4\\'PAID\\') then `car_id` else NULL end) |\n| marketplace_fixed_price_work_orders | locked_car_id | (case when (`status` in (_utf8mb4\\'PENDING_PAYMENT\\',_utf8mb4\\'PAID\\')) then `car_id` else NULL end) |\n| marketplace_inquiry_work_orders | active_user_id | (case when (`status` in (_utf8mb4\\'PENDING_INQUIRY\\',_utf8mb4\\'PENDING_TRADE\\')) then `user_id` else NULL end) |\n| marketplace_inquiry_work_orders | traded_car_id | (case when (`status` = _utf8mb4\\'TRADED\\') then `car_id` else NULL end) |\n| sys_car_auction_settings | active_car_id | (case when (`is_active` = 1) then `car_id` else NULL end) |\n| sys_car_images | cover_car_id | (case when (`is_cover` = 1) then `car_id` else NULL end) |\n| sys_car_inspection_reports | current_car_id | (case when (`is_current` = 1) then `car_id` else NULL end) |\n| sys_cars | odometer_km | (case when (`odometer_unit` = _utf8mb4\\'KM\\') then `odometer_value` when (`odometer_unit` = _utf8mb4\\'MI\\') then round((`odometer_value` * 1.609344),3) else NULL end) |\n(10 rows, 136ms)\n\nServer messages:\n- WARNING: View 'auction.v_public_vehicle' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them (code: 1356)\n- WARNING: View 'auction.v_public_vehicle_damage' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them (code: 1356)\n- WARNING: View 'auction.v_public_vehicle_fee' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them (code: 1356)\n- WARNING: View 'auction.v_public_vehicle_image' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them (code: 1356)\n- WARNING: View 'auction.v_public_vehicle_inspection_report' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them (code: 1356)"
+    }
+  ],
+  "structuredContent": {
+    "result": {
+      "columns": [
+        "TABLE_NAME",
+        "COLUMN_NAME",
+        "GENERATION_EXPRESSION"
+      ],
+      "column_types": [
+        "varchar",
+        "varchar",
+        "text"
+      ],
+      "column_sortables": [],
+      "rows": [
+        [
+          "marketplace_auction_work_orders",
+          "active_user_id",
+          "(case when (`status` in (_utf8mb4\\'PENDING_PAYMENT\\',_utf8mb4\\'PAID\\')) then `user_id` else NULL end)"
+        ],
+        [
+          "marketplace_fixed_price_deposit_work_orders",
+          "active_user_id",
+          "(case when (`status` in (_utf8mb4\\'PENDING_PAYMENT\\',_utf8mb4\\'PAID\\')) then `user_id` else NULL end)"
+        ],
+        [
+          "marketplace_fixed_price_deposit_work_orders",
+          "locked_car_id",
+          "(case when (`status` = _utf8mb4\\'PAID\\') then `car_id` else NULL end)"
+        ],
+        [
+          "marketplace_fixed_price_work_orders",
+          "locked_car_id",
+          "(case when (`status` in (_utf8mb4\\'PENDING_PAYMENT\\',_utf8mb4\\'PAID\\')) then `car_id` else NULL end)"
+        ],
+        [
+          "marketplace_inquiry_work_orders",
+          "active_user_id",
+          "(case when (`status` in (_utf8mb4\\'PENDING_INQUIRY\\',_utf8mb4\\'PENDING_TRADE\\')) then `user_id` else NULL end)"
+        ],
+        [
+          "marketplace_inquiry_work_orders",
+          "traded_car_id",
+          "(case when (`status` = _utf8mb4\\'TRADED\\') then `car_id` else NULL end)"
+        ],
+        [
+          "sys_car_auction_settings",
+          "active_car_id",
+          "(case when (`is_active` = 1) then `car_id` else NULL end)"
+        ],
+        [
+          "sys_car_images",
+          "cover_car_id",
+          "(case when (`is_cover` = 1) then `car_id` else NULL end)"
+        ],
+        [
+          "sys_car_inspection_reports",
+          "current_car_id",
+          "(case when (`is_current` = 1) then `car_id` else NULL end)"
+        ],
+        [
+          "sys_cars",
+          "odometer_km",
+          "(case when (`odometer_unit` = _utf8mb4\\'KM\\') then `odometer_value` when (`odometer_unit` = _utf8mb4\\'MI\\') then round((`odometer_value` * 1.609344),3) else NULL end)"
+        ]
+      ],
+      "affected_rows": 0,
+      "execution_time_ms": 136,
+      "truncated": false,
+      "session_id": null,
+      "has_more": false,
+      "messages": [
+        {
+          "severity": "Warning",
+          "message": "View 'auction.v_public_vehicle' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          "code": "1356"
+        },
+        {
+          "severity": "Warning",
+          "message": "View 'auction.v_public_vehicle_damage' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          "code": "1356"
+        },
+        {
+          "severity": "Warning",
+          "message": "View 'auction.v_public_vehicle_fee' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          "code": "1356"
+        },
+        {
+          "severity": "Warning",
+          "message": "View 'auction.v_public_vehicle_image' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          "code": "1356"
+        },
+        {
+          "severity": "Warning",
+          "message": "View 'auction.v_public_vehicle_inspection_report' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          "code": "1356"
+        }
+      ]
+    }
+  },
+  "isError": false
+}

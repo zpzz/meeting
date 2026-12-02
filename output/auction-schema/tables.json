@@ -1,0 +1,216 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "| TABLE_NAME | TABLE_TYPE | TABLE_COMMENT | ENGINE |\n|---|---|---|---|\n| auction_users | BASE TABLE | 用户表 | InnoDB |\n| invite_history | BASE TABLE | 用户邀请历史表 | InnoDB |\n| marketplace_auction_trade_work_orders | BASE TABLE | 拍卖成交车款工单，一轮一单，全额支付及退款；总价不含保证金，取消或退款均不退保证金 | InnoDB |\n| marketplace_auction_work_orders | BASE TABLE | 用户参拍及保证金冻结工单 | InnoDB |\n| marketplace_fixed_price_deposit_work_orders | BASE TABLE | 直售定金及保证金冻结工单 | InnoDB |\n| marketplace_fixed_price_work_orders | BASE TABLE | 用户直售积分定金及车款交易工单 | InnoDB |\n| marketplace_inquiry_work_orders | BASE TABLE | 用户车辆询价及运维跟进工单 | InnoDB |\n| member_points_adjustment_history | BASE TABLE | 企业人员调整网站客户积分的历史记录 | InnoDB |\n| sys_car_auction_settings | BASE TABLE | 车辆拍卖轮次配置，独立UUID；每车最多一个生效轮次，历史只读，底价仅员工可见 | InnoDB |\n| sys_car_brands | BASE TABLE | 主要汽车品牌字典表 | InnoDB |\n| sys_car_damage_types | BASE TABLE | 车辆损伤类型字典表 | InnoDB |\n| sys_car_damages | BASE TABLE | 车辆多种损伤，禁止逗号拼接 | InnoDB |\n| sys_car_fees | BASE TABLE | 公开费用明细；缺失费用不代表免费 | InnoDB |\n| sys_car_images | BASE TABLE | 车辆图片；数据库保证每车最多一张主图 | InnoDB |\n| sys_car_inspection_reports | BASE TABLE | 检测报告历史；每车最多一份当前报告 | InnoDB |\n| sys_car_manufacturers | BASE TABLE | 汽车制造商字典表 | InnoDB |\n| sys_car_sales | BASE TABLE | 当前销售方式与发布设置，不承载竞价流水 | InnoDB |\n| sys_car_translations | BASE TABLE | 车辆公开内容译文，不承载内部价格或客户自由输入 | InnoDB |\n| sys_cars | BASE TABLE | 车辆主档与可筛选属性 | InnoDB |\n| sys_countries | BASE TABLE | 全世界国家与地区字典表 | InnoDB |\n| sys_users | BASE TABLE |  | InnoDB |\n| v_public_vehicle | VIEW | View 'auction.v_public_vehicle' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them | NULL |\n| v_public_vehicle_damage | VIEW | View 'auction.v_public_vehicle_damage' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them | NULL |\n| v_public_vehicle_fee | VIEW | View 'auction.v_public_vehicle_fee' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them | NULL |\n| v_public_vehicle_image | VIEW | View 'auction.v_public_vehicle_image' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them | NULL |\n| v_public_vehicle_inspection_report | VIEW | View 'auction.v_public_vehicle_inspection_report' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them | NULL |\n(26 rows, 171ms)\n\nServer messages:\n- WARNING: View 'auction.v_public_vehicle' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them (code: 1356)\n- WARNING: View 'auction.v_public_vehicle_damage' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them (code: 1356)\n- WARNING: View 'auction.v_public_vehicle_fee' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them (code: 1356)\n- WARNING: View 'auction.v_public_vehicle_image' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them (code: 1356)\n- WARNING: View 'auction.v_public_vehicle_inspection_report' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them (code: 1356)"
+    }
+  ],
+  "structuredContent": {
+    "result": {
+      "columns": [
+        "TABLE_NAME",
+        "TABLE_TYPE",
+        "TABLE_COMMENT",
+        "ENGINE"
+      ],
+      "column_types": [
+        "varchar",
+        "enum",
+        "text",
+        "varchar"
+      ],
+      "column_sortables": [],
+      "rows": [
+        [
+          "auction_users",
+          "BASE TABLE",
+          "用户表",
+          "InnoDB"
+        ],
+        [
+          "invite_history",
+          "BASE TABLE",
+          "用户邀请历史表",
+          "InnoDB"
+        ],
+        [
+          "marketplace_auction_trade_work_orders",
+          "BASE TABLE",
+          "拍卖成交车款工单，一轮一单，全额支付及退款；总价不含保证金，取消或退款均不退保证金",
+          "InnoDB"
+        ],
+        [
+          "marketplace_auction_work_orders",
+          "BASE TABLE",
+          "用户参拍及保证金冻结工单",
+          "InnoDB"
+        ],
+        [
+          "marketplace_fixed_price_deposit_work_orders",
+          "BASE TABLE",
+          "直售定金及保证金冻结工单",
+          "InnoDB"
+        ],
+        [
+          "marketplace_fixed_price_work_orders",
+          "BASE TABLE",
+          "用户直售积分定金及车款交易工单",
+          "InnoDB"
+        ],
+        [
+          "marketplace_inquiry_work_orders",
+          "BASE TABLE",
+          "用户车辆询价及运维跟进工单",
+          "InnoDB"
+        ],
+        [
+          "member_points_adjustment_history",
+          "BASE TABLE",
+          "企业人员调整网站客户积分的历史记录",
+          "InnoDB"
+        ],
+        [
+          "sys_car_auction_settings",
+          "BASE TABLE",
+          "车辆拍卖轮次配置，独立UUID；每车最多一个生效轮次，历史只读，底价仅员工可见",
+          "InnoDB"
+        ],
+        [
+          "sys_car_brands",
+          "BASE TABLE",
+          "主要汽车品牌字典表",
+          "InnoDB"
+        ],
+        [
+          "sys_car_damage_types",
+          "BASE TABLE",
+          "车辆损伤类型字典表",
+          "InnoDB"
+        ],
+        [
+          "sys_car_damages",
+          "BASE TABLE",
+          "车辆多种损伤，禁止逗号拼接",
+          "InnoDB"
+        ],
+        [
+          "sys_car_fees",
+          "BASE TABLE",
+          "公开费用明细；缺失费用不代表免费",
+          "InnoDB"
+        ],
+        [
+          "sys_car_images",
+          "BASE TABLE",
+          "车辆图片；数据库保证每车最多一张主图",
+          "InnoDB"
+        ],
+        [
+          "sys_car_inspection_reports",
+          "BASE TABLE",
+          "检测报告历史；每车最多一份当前报告",
+          "InnoDB"
+        ],
+        [
+          "sys_car_manufacturers",
+          "BASE TABLE",
+          "汽车制造商字典表",
+          "InnoDB"
+        ],
+        [
+          "sys_car_sales",
+          "BASE TABLE",
+          "当前销售方式与发布设置，不承载竞价流水",
+          "InnoDB"
+        ],
+        [
+          "sys_car_translations",
+          "BASE TABLE",
+          "车辆公开内容译文，不承载内部价格或客户自由输入",
+          "InnoDB"
+        ],
+        [
+          "sys_cars",
+          "BASE TABLE",
+          "车辆主档与可筛选属性",
+          "InnoDB"
+        ],
+        [
+          "sys_countries",
+          "BASE TABLE",
+          "全世界国家与地区字典表",
+          "InnoDB"
+        ],
+        [
+          "sys_users",
+          "BASE TABLE",
+          "",
+          "InnoDB"
+        ],
+        [
+          "v_public_vehicle",
+          "VIEW",
+          "View 'auction.v_public_vehicle' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          null
+        ],
+        [
+          "v_public_vehicle_damage",
+          "VIEW",
+          "View 'auction.v_public_vehicle_damage' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          null
+        ],
+        [
+          "v_public_vehicle_fee",
+          "VIEW",
+          "View 'auction.v_public_vehicle_fee' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          null
+        ],
+        [
+          "v_public_vehicle_image",
+          "VIEW",
+          "View 'auction.v_public_vehicle_image' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          null
+        ],
+        [
+          "v_public_vehicle_inspection_report",
+          "VIEW",
+          "View 'auction.v_public_vehicle_inspection_report' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          null
+        ]
+      ],
+      "affected_rows": 0,
+      "execution_time_ms": 171,
+      "truncated": false,
+      "session_id": null,
+      "has_more": false,
+      "messages": [
+        {
+          "severity": "Warning",
+          "message": "View 'auction.v_public_vehicle' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          "code": "1356"
+        },
+        {
+          "severity": "Warning",
+          "message": "View 'auction.v_public_vehicle_damage' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          "code": "1356"
+        },
+        {
+          "severity": "Warning",
+          "message": "View 'auction.v_public_vehicle_fee' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          "code": "1356"
+        },
+        {
+          "severity": "Warning",
+          "message": "View 'auction.v_public_vehicle_image' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          "code": "1356"
+        },
+        {
+          "severity": "Warning",
+          "message": "View 'auction.v_public_vehicle_inspection_report' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them",
+          "code": "1356"
+        }
+      ]
+    }
+  },
+  "isError": false
+}

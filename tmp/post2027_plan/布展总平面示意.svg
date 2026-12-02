@@ -1,0 +1,287 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+<title>2027新年邮局｜西岸梦中心布展总平面示意</title>
+<desc>访客由左进入，依次经过移动车、敲章、拍照、投信及市集。后场补给有独立入口。设备位置与场界均为布展概念。</desc>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#F6F0E6" stroke="none" stroke-width="1" />
+<rect x="27" y="28" width="1159" height="944" rx="15" fill="#FCF9F3" stroke="#D7C9B7" stroke-width="1.2" />
+<line x1="1208" y1="48" x2="1208" y2="949" stroke="#D7C9B7" stroke-width="1.2" stroke-linecap="round" />
+<rect x="61" y="131" width="374" height="273" rx="12" fill="#F3E7D8" stroke="none" stroke-width="1" />
+<rect x="451" y="131" width="388" height="273" rx="12" fill="#F3E7D8" stroke="none" stroke-width="1" />
+<rect x="854" y="131" width="299" height="273" rx="12" fill="#F3E7D8" stroke="none" stroke-width="1" />
+<rect x="223" y="654" width="524" height="174" rx="12" fill="#F3E7D8" stroke="none" stroke-width="1" />
+<rect x="780" y="654" width="373" height="174" rx="12" fill="#F3E7D8" stroke="none" stroke-width="1" />
+<text x="68" y="86" text-anchor="start" fill="#5F7070" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="19" font-weight="700" letter-spacing="0">后场补给入口</text>
+<path d="M 208 79 H 262 Q 278 79 278 96 V 165" fill="none" stroke="#5F7070" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<g transform="translate(278 161) rotate(90)">
+<path d="M -6 -5 L 0 0 L -6 5" fill="none" stroke="#5F7070" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="323" y="87" text-anchor="start" fill="#5F7070" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" font-weight="400" letter-spacing="0">车辆后侧补给</text>
+<rect x="95" y="184" width="302" height="124" rx="12" fill="#E0C4AB" stroke="#956A41" stroke-width="1.3" />
+<rect x="91" y="176" width="302" height="124" rx="12" fill="#AC3B31" stroke="#A72821" stroke-width="2.5" />
+<rect x="105" y="188" width="274" height="100" rx="6" fill="none" stroke="#D99178" stroke-width="1.2" />
+<rect x="135" y="171" width="24" height="5" rx="1" fill="#382F2A" stroke="none" stroke-width="1" />
+<rect x="135" y="299" width="24" height="5" rx="1" fill="#382F2A" stroke="none" stroke-width="1" />
+<rect x="338" y="171" width="24" height="5" rx="1" fill="#382F2A" stroke="none" stroke-width="1" />
+<rect x="338" y="299" width="24" height="5" rx="1" fill="#382F2A" stroke="none" stroke-width="1" />
+<text x="243" y="230" text-anchor="middle" fill="#FFF4DE" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="26" font-weight="700" letter-spacing="0">移动邮局车</text>
+<text x="243" y="260" text-anchor="middle" fill="#F4D7BC" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="20" font-weight="400" letter-spacing="0">4.0 × 2.0 m</text>
+<path d="M 116 302 H 361 L 353 331 H 124 Z" fill="#ECD3AD" stroke="#956A41" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="125" y1="326" x2="352" y2="326" stroke="#BC7759" stroke-width="2" stroke-linecap="round" />
+<text x="241" y="368" text-anchor="middle" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="20" font-weight="400" letter-spacing="0">售卖窗口</text>
+<text x="646" y="177" text-anchor="middle" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="25" font-weight="700" letter-spacing="0">敲章台</text>
+<rect x="474" y="205" width="162" height="125" rx="2" fill="#F8EFDB" stroke="#956A41" stroke-width="1.4" />
+<line x1="474" y1="205" x2="555" y2="267" stroke="#C5AB88" stroke-width="1" stroke-linecap="round" />
+<circle cx="474" cy="205" r="3" fill="#956A41" stroke="none" stroke-width="1"/>
+<line x1="636" y1="205" x2="555" y2="267" stroke="#C5AB88" stroke-width="1" stroke-linecap="round" />
+<circle cx="636" cy="205" r="3" fill="#956A41" stroke="none" stroke-width="1"/>
+<line x1="474" y1="330" x2="555" y2="267" stroke="#C5AB88" stroke-width="1" stroke-linecap="round" />
+<circle cx="474" cy="330" r="3" fill="#956A41" stroke="none" stroke-width="1"/>
+<line x1="636" y1="330" x2="555" y2="267" stroke="#C5AB88" stroke-width="1" stroke-linecap="round" />
+<circle cx="636" cy="330" r="3" fill="#956A41" stroke="none" stroke-width="1"/>
+<rect x="515" y="287" width="16" height="10" rx="2" fill="#E8D8BC" stroke="#956A41" stroke-width="1" />
+<line x1="516" y1="299" x2="530" y2="299" stroke="#956A41" stroke-width="1.6" stroke-linecap="round" />
+<rect x="515" y="236" width="16" height="10" rx="2" fill="#E8D8BC" stroke="#956A41" stroke-width="1" />
+<line x1="516" y1="248" x2="530" y2="248" stroke="#956A41" stroke-width="1.6" stroke-linecap="round" />
+<rect x="547" y="287" width="16" height="10" rx="2" fill="#E8D8BC" stroke="#956A41" stroke-width="1" />
+<line x1="548" y1="299" x2="562" y2="299" stroke="#956A41" stroke-width="1.6" stroke-linecap="round" />
+<rect x="547" y="236" width="16" height="10" rx="2" fill="#E8D8BC" stroke="#956A41" stroke-width="1" />
+<line x1="548" y1="248" x2="562" y2="248" stroke="#956A41" stroke-width="1.6" stroke-linecap="round" />
+<rect x="579" y="287" width="16" height="10" rx="2" fill="#E8D8BC" stroke="#956A41" stroke-width="1" />
+<line x1="580" y1="299" x2="594" y2="299" stroke="#956A41" stroke-width="1.6" stroke-linecap="round" />
+<rect x="579" y="236" width="16" height="10" rx="2" fill="#E8D8BC" stroke="#956A41" stroke-width="1" />
+<line x1="580" y1="248" x2="594" y2="248" stroke="#956A41" stroke-width="1.6" stroke-linecap="round" />
+<rect x="504" y="252" width="102" height="30" rx="2.5" fill="#FFFFFA" stroke="#956A41" stroke-width="1.7" />
+<rect x="529" y="264" width="10" height="7" rx="1" fill="#D6BDA5" stroke="#956A41" stroke-width="0.8" />
+<rect x="570" y="264" width="10" height="7" rx="1" fill="#D6BDA5" stroke="#956A41" stroke-width="0.8" />
+<line x1="545" y1="254" x2="545" y2="281" stroke="#C58063" stroke-width="2" stroke-linecap="round" />
+<polygon points="797.05,291.87 761.87,327.05 712.13,327.05 676.95,291.87 676.95,242.13 712.13,206.95 761.87,206.95 797.05,242.13" fill="#F6E8D0" stroke="#956A41" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="797.0521696132337" y1="291.87442310373086" x2="737" y2="267" stroke="#C3AA87" stroke-width="1" stroke-linecap="round" />
+<line x1="761.8744231037308" y1="327.0521696132336" x2="737" y2="267" stroke="#C3AA87" stroke-width="1" stroke-linecap="round" />
+<line x1="712.1255768962692" y1="327.0521696132336" x2="737" y2="267" stroke="#C3AA87" stroke-width="1" stroke-linecap="round" />
+<line x1="676.9478303867663" y1="291.87442310373086" x2="737" y2="267" stroke="#C3AA87" stroke-width="1" stroke-linecap="round" />
+<line x1="676.9478303867663" y1="242.12557689626917" x2="737" y2="267" stroke="#C3AA87" stroke-width="1" stroke-linecap="round" />
+<line x1="712.1255768962691" y1="206.94783038676638" x2="737" y2="267" stroke="#C3AA87" stroke-width="1" stroke-linecap="round" />
+<line x1="761.8744231037308" y1="206.94783038676638" x2="737" y2="267" stroke="#C3AA87" stroke-width="1" stroke-linecap="round" />
+<line x1="797.0521696132337" y1="242.12557689626914" x2="737" y2="267" stroke="#C3AA87" stroke-width="1" stroke-linecap="round" />
+<rect x="697" y="287" width="16" height="10" rx="2" fill="#E8D8BC" stroke="#956A41" stroke-width="1" />
+<line x1="698" y1="299" x2="712" y2="299" stroke="#956A41" stroke-width="1.6" stroke-linecap="round" />
+<rect x="697" y="236" width="16" height="10" rx="2" fill="#E8D8BC" stroke="#956A41" stroke-width="1" />
+<line x1="698" y1="248" x2="712" y2="248" stroke="#956A41" stroke-width="1.6" stroke-linecap="round" />
+<rect x="729" y="287" width="16" height="10" rx="2" fill="#E8D8BC" stroke="#956A41" stroke-width="1" />
+<line x1="730" y1="299" x2="744" y2="299" stroke="#956A41" stroke-width="1.6" stroke-linecap="round" />
+<rect x="729" y="236" width="16" height="10" rx="2" fill="#E8D8BC" stroke="#956A41" stroke-width="1" />
+<line x1="730" y1="248" x2="744" y2="248" stroke="#956A41" stroke-width="1.6" stroke-linecap="round" />
+<rect x="761" y="287" width="16" height="10" rx="2" fill="#E8D8BC" stroke="#956A41" stroke-width="1" />
+<line x1="762" y1="299" x2="776" y2="299" stroke="#956A41" stroke-width="1.6" stroke-linecap="round" />
+<rect x="761" y="236" width="16" height="10" rx="2" fill="#E8D8BC" stroke="#956A41" stroke-width="1" />
+<line x1="762" y1="248" x2="776" y2="248" stroke="#956A41" stroke-width="1.6" stroke-linecap="round" />
+<rect x="686" y="252" width="102" height="30" rx="2.5" fill="#FFFFFA" stroke="#956A41" stroke-width="1.7" />
+<rect x="711" y="264" width="10" height="7" rx="1" fill="#D6BDA5" stroke="#956A41" stroke-width="0.8" />
+<rect x="752" y="264" width="10" height="7" rx="1" fill="#D6BDA5" stroke="#956A41" stroke-width="0.8" />
+<line x1="727" y1="254" x2="727" y2="281" stroke="#C58063" stroke-width="2" stroke-linecap="round" />
+<text x="555" y="368" text-anchor="middle" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="19" font-weight="400" letter-spacing="0">帐篷桌</text>
+<text x="737" y="368" text-anchor="middle" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="19" font-weight="400" letter-spacing="0">阳伞桌</text>
+<text x="1004" y="178" text-anchor="middle" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="24" font-weight="700" letter-spacing="0">生肖邮票打卡墙</text>
+<rect x="879" y="215" width="250" height="15" rx="3" fill="#AA4538" stroke="#A72821" stroke-width="1.5" />
+<circle cx="890" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="903" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="916" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="929" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="942" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="955" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="968" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="981" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="994" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="1007" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="1020" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="1033" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="1046" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="1059" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="1072" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="1085" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="1098" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="1111" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<circle cx="1124" cy="215" r="2.4" fill="#F3E7D8" stroke="none" stroke-width="1"/>
+<rect x="895" y="230" width="16" height="8" rx="1" fill="#956A41" stroke="none" stroke-width="1" />
+<rect x="1097" y="230" width="16" height="8" rx="1" fill="#956A41" stroke="none" stroke-width="1" />
+<path d="M 939 293 H 1068" fill="none" stroke="#956A41" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="1004" y="282" text-anchor="middle" fill="#956A41" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="400" letter-spacing="0">合影站位</text>
+<path d="M 974 326 l 30 -29 l 30 29" fill="none" stroke="#C4A283" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<rect x="991" y="333" width="26" height="15" rx="3" fill="#FCF9F3" stroke="#956A41" stroke-width="1.5" />
+<rect x="998" y="330" width="10" height="4" rx="1" fill="#FCF9F3" stroke="#956A41" stroke-width="1" />
+<circle cx="1004" cy="341" r="4" fill="none" stroke="#956A41" stroke-width="1.3"/>
+<text x="1004" y="376" text-anchor="middle" fill="#956A41" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" font-weight="400" letter-spacing="0">拍摄位</text>
+<path d="M 56 495 H 104 Q 124 495 134 476 L 150 446 Q 158 431 177 431 H 1057 Q 1109 431 1109 483 V 531 Q 1109 588 1049 588 H 136 Q 108 588 96 612 L 85 630 Q 77 643 56 643" fill="none" stroke="#DBA092" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(111 491) rotate(-25)">
+<path d="M -6 -5 L 0 0 L -6 5" fill="none" stroke="#A72821" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(422 431) rotate(0)">
+<path d="M -6 -5 L 0 0 L -6 5" fill="none" stroke="#A72821" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(826 431) rotate(0)">
+<path d="M -6 -5 L 0 0 L -6 5" fill="none" stroke="#A72821" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(1109 511) rotate(90)">
+<path d="M -6 -5 L 0 0 L -6 5" fill="none" stroke="#A72821" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(749 588) rotate(180)">
+<path d="M -6 -5 L 0 0 L -6 5" fill="none" stroke="#A72821" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(314 588) rotate(180)">
+<path d="M -6 -5 L 0 0 L -6 5" fill="none" stroke="#A72821" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(92 620) rotate(120)">
+<path d="M -6 -5 L 0 0 L -6 5" fill="none" stroke="#A72821" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<polygon points="259.20,431.00 261.86,433.46 261.45,435.90 258.12,437.34 257.30,439.33 258.63,442.70 257.20,444.72 253.58,444.58 251.97,446.01 251.70,449.63 249.55,450.82 246.34,449.12 244.27,449.72 242.46,452.86 240.00,453.00 237.85,450.08 235.73,449.72 232.73,451.77 230.45,450.82 229.78,447.26 228.03,446.01 224.44,446.56 222.80,444.72 223.74,441.22 222.70,439.33 219.23,438.27 218.55,435.90 220.92,433.15 220.80,431.00 218.14,428.54 218.55,426.10 221.88,424.66 222.70,422.67 221.37,419.30 222.80,417.28 226.42,417.42 228.03,415.99 228.30,412.37 230.45,411.18 233.66,412.88 235.73,412.28 237.54,409.14 240.00,409.00 242.15,411.92 244.27,412.28 247.27,410.23 249.55,411.18 250.22,414.74 251.97,415.99 255.56,415.44 257.20,417.28 256.26,420.78 257.30,422.67 260.77,423.73 261.45,426.10 259.08,428.85" fill="#A72821" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="240" cy="431" r="16" fill="none" stroke="#E9BDB0" stroke-width="0.8"/>
+<text x="240" y="437.0" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17.0" font-weight="700" letter-spacing="0">01</text>
+<polygon points="664.20,431.00 666.86,433.46 666.45,435.90 663.12,437.34 662.30,439.33 663.63,442.70 662.20,444.72 658.58,444.58 656.97,446.01 656.70,449.63 654.55,450.82 651.34,449.12 649.27,449.72 647.46,452.86 645.00,453.00 642.85,450.08 640.73,449.72 637.73,451.77 635.45,450.82 634.78,447.26 633.03,446.01 629.44,446.56 627.80,444.72 628.74,441.22 627.70,439.33 624.23,438.27 623.55,435.90 625.92,433.15 625.80,431.00 623.14,428.54 623.55,426.10 626.88,424.66 627.70,422.67 626.37,419.30 627.80,417.28 631.42,417.42 633.03,415.99 633.30,412.37 635.45,411.18 638.66,412.88 640.73,412.28 642.54,409.14 645.00,409.00 647.15,411.92 649.27,412.28 652.27,410.23 654.55,411.18 655.22,414.74 656.97,415.99 660.56,415.44 662.20,417.28 661.26,420.78 662.30,422.67 665.77,423.73 666.45,426.10 664.08,428.85" fill="#A72821" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="645" cy="431" r="16" fill="none" stroke="#E9BDB0" stroke-width="0.8"/>
+<text x="645" y="437.0" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17.0" font-weight="700" letter-spacing="0">02</text>
+<polygon points="1021.20,431.00 1023.86,433.46 1023.45,435.90 1020.12,437.34 1019.30,439.33 1020.63,442.70 1019.20,444.72 1015.58,444.58 1013.97,446.01 1013.70,449.63 1011.55,450.82 1008.34,449.12 1006.27,449.72 1004.46,452.86 1002.00,453.00 999.85,450.08 997.73,449.72 994.73,451.77 992.45,450.82 991.78,447.26 990.03,446.01 986.44,446.56 984.80,444.72 985.74,441.22 984.70,439.33 981.23,438.27 980.55,435.90 982.92,433.15 982.80,431.00 980.14,428.54 980.55,426.10 983.88,424.66 984.70,422.67 983.37,419.30 984.80,417.28 988.42,417.42 990.03,415.99 990.30,412.37 992.45,411.18 995.66,412.88 997.73,412.28 999.54,409.14 1002.00,409.00 1004.15,411.92 1006.27,412.28 1009.27,410.23 1011.55,411.18 1012.22,414.74 1013.97,415.99 1017.56,415.44 1019.20,417.28 1018.26,420.78 1019.30,422.67 1022.77,423.73 1023.45,426.10 1021.08,428.85" fill="#A72821" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="1002" cy="431" r="16" fill="none" stroke="#E9BDB0" stroke-width="0.8"/>
+<text x="1002" y="437.0" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17.0" font-weight="700" letter-spacing="0">03</text>
+<polygon points="991.20,588.00 993.86,590.46 993.45,592.90 990.12,594.34 989.30,596.33 990.63,599.70 989.20,601.72 985.58,601.58 983.97,603.01 983.70,606.63 981.55,607.82 978.34,606.12 976.27,606.72 974.46,609.86 972.00,610.00 969.85,607.08 967.73,606.72 964.73,608.77 962.45,607.82 961.78,604.26 960.03,603.01 956.44,603.56 954.80,601.72 955.74,598.22 954.70,596.33 951.23,595.27 950.55,592.90 952.92,590.15 952.80,588.00 950.14,585.54 950.55,583.10 953.88,581.66 954.70,579.67 953.37,576.30 954.80,574.28 958.42,574.42 960.03,572.99 960.30,569.37 962.45,568.18 965.66,569.88 967.73,569.28 969.54,566.14 972.00,566.00 974.15,568.92 976.27,569.28 979.27,567.23 981.55,568.18 982.22,571.74 983.97,572.99 987.56,572.44 989.20,574.28 988.26,577.78 989.30,579.67 992.77,580.73 993.45,583.10 991.08,585.85" fill="#A72821" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="972" cy="588" r="16" fill="none" stroke="#E9BDB0" stroke-width="0.8"/>
+<text x="972" y="594.0" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17.0" font-weight="700" letter-spacing="0">04</text>
+<polygon points="509.20,588.00 511.86,590.46 511.45,592.90 508.12,594.34 507.30,596.33 508.63,599.70 507.20,601.72 503.58,601.58 501.97,603.01 501.70,606.63 499.55,607.82 496.34,606.12 494.27,606.72 492.46,609.86 490.00,610.00 487.85,607.08 485.73,606.72 482.73,608.77 480.45,607.82 479.78,604.26 478.03,603.01 474.44,603.56 472.80,601.72 473.74,598.22 472.70,596.33 469.23,595.27 468.55,592.90 470.92,590.15 470.80,588.00 468.14,585.54 468.55,583.10 471.88,581.66 472.70,579.67 471.37,576.30 472.80,574.28 476.42,574.42 478.03,572.99 478.30,569.37 480.45,568.18 483.66,569.88 485.73,569.28 487.54,566.14 490.00,566.00 492.15,568.92 494.27,569.28 497.27,567.23 499.55,568.18 500.22,571.74 501.97,572.99 505.56,572.44 507.20,574.28 506.26,577.78 507.30,579.67 510.77,580.73 511.45,583.10 509.08,585.85" fill="#A72821" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="490" cy="588" r="16" fill="none" stroke="#E9BDB0" stroke-width="0.8"/>
+<text x="490" y="594.0" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17.0" font-weight="700" letter-spacing="0">05</text>
+<text x="68" y="540" text-anchor="start" fill="#A72821" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="19" font-weight="700" letter-spacing="0">入场</text>
+<text x="66" y="683" text-anchor="start" fill="#A72821" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="19" font-weight="700" letter-spacing="0">离场</text>
+<rect x="215.3" y="506" width="5.4" height="16" rx="1" fill="#FCF9F3" stroke="#5F7070" stroke-width="1.5" />
+<circle cx="218" cy="506" r="2.4" fill="#5F7070" stroke="none" stroke-width="1"/>
+<circle cx="218" cy="522" r="2.4" fill="#5F7070" stroke="none" stroke-width="1"/>
+<rect x="241.3" y="506" width="5.4" height="16" rx="1" fill="#FCF9F3" stroke="#5F7070" stroke-width="1.5" />
+<circle cx="244" cy="506" r="2.4" fill="#5F7070" stroke="none" stroke-width="1"/>
+<circle cx="244" cy="522" r="2.4" fill="#5F7070" stroke="none" stroke-width="1"/>
+<rect x="210" y="511.5" width="42" height="5" rx="1.3" fill="#5F7070" stroke="#5F7070" stroke-width="1" />
+<text x="266" y="521" text-anchor="start" fill="#5F7070" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" font-weight="400" letter-spacing="0">活动导览</text>
+<rect x="606.3" y="506" width="5.4" height="16" rx="1" fill="#FCF9F3" stroke="#5F7070" stroke-width="1.5" />
+<circle cx="609" cy="506" r="2.4" fill="#5F7070" stroke="none" stroke-width="1"/>
+<circle cx="609" cy="522" r="2.4" fill="#5F7070" stroke="none" stroke-width="1"/>
+<rect x="632.3" y="506" width="5.4" height="16" rx="1" fill="#FCF9F3" stroke="#5F7070" stroke-width="1.5" />
+<circle cx="635" cy="506" r="2.4" fill="#5F7070" stroke="none" stroke-width="1"/>
+<circle cx="635" cy="522" r="2.4" fill="#5F7070" stroke="none" stroke-width="1"/>
+<rect x="601" y="511.5" width="42" height="5" rx="1.3" fill="#5F7070" stroke="#5F7070" stroke-width="1" />
+<text x="657" y="521" text-anchor="start" fill="#5F7070" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" font-weight="400" letter-spacing="0">邮品陈列</text>
+<rect x="921.3" y="506" width="5.4" height="16" rx="1" fill="#FCF9F3" stroke="#5F7070" stroke-width="1.5" />
+<circle cx="924" cy="506" r="2.4" fill="#5F7070" stroke="none" stroke-width="1"/>
+<circle cx="924" cy="522" r="2.4" fill="#5F7070" stroke="none" stroke-width="1"/>
+<rect x="947.3" y="506" width="5.4" height="16" rx="1" fill="#FCF9F3" stroke="#5F7070" stroke-width="1.5" />
+<circle cx="950" cy="506" r="2.4" fill="#5F7070" stroke="none" stroke-width="1"/>
+<circle cx="950" cy="522" r="2.4" fill="#5F7070" stroke="none" stroke-width="1"/>
+<rect x="916" y="511.5" width="42" height="5" rx="1.3" fill="#5F7070" stroke="#5F7070" stroke-width="1" />
+<text x="972" y="521" text-anchor="start" fill="#5F7070" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" font-weight="400" letter-spacing="0">祝福留言</text>
+<text x="255" y="694" text-anchor="start" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="23" font-weight="700" letter-spacing="0">市集花车</text>
+<rect x="374" y="716" width="118" height="62" rx="5" fill="#E9D5B8" stroke="#956A41" stroke-width="2.3" />
+<rect x="384" y="723" width="98" height="43" rx="3" fill="#FAF2E2" stroke="#956A41" stroke-width="1.2" />
+<rect x="374" y="763" width="118" height="15" rx="0" fill="#FAF1DE" stroke="#956A41" stroke-width="1.2" />
+<rect x="375.0" y="763" width="7.3" height="14.5" rx="0" fill="#C96E53" stroke="none" stroke-width="1" />
+<rect x="389.6" y="763" width="7.3" height="14.5" rx="0" fill="#C96E53" stroke="none" stroke-width="1" />
+<rect x="404.2" y="763" width="7.3" height="14.5" rx="0" fill="#C96E53" stroke="none" stroke-width="1" />
+<rect x="418.8" y="763" width="7.3" height="14.5" rx="0" fill="#C96E53" stroke="none" stroke-width="1" />
+<rect x="433.4" y="763" width="7.3" height="14.5" rx="0" fill="#C96E53" stroke="none" stroke-width="1" />
+<rect x="448.0" y="763" width="7.3" height="14.5" rx="0" fill="#C96E53" stroke="none" stroke-width="1" />
+<rect x="462.6" y="763" width="7.3" height="14.5" rx="0" fill="#C96E53" stroke="none" stroke-width="1" />
+<rect x="477.2" y="763" width="7.3" height="14.5" rx="0" fill="#C96E53" stroke="none" stroke-width="1" />
+<rect x="386" y="778" width="16" height="5" rx="1.6" fill="#382F2A" stroke="#382F2A" stroke-width="1" />
+<rect x="464" y="778" width="16" height="5" rx="1.6" fill="#382F2A" stroke="#382F2A" stroke-width="1" />
+<line x1="492" y1="735" x2="505" y2="735" stroke="#956A41" stroke-width="3" stroke-linecap="round" />
+<line x1="492" y1="759" x2="505" y2="759" stroke="#956A41" stroke-width="3" stroke-linecap="round" />
+<line x1="505" y1="735" x2="505" y2="759" stroke="#382F2A" stroke-width="3" stroke-linecap="round" />
+<rect x="393" y="730" width="20" height="22" rx="1" fill="#EBCBC0" stroke="#956A41" stroke-width="0.8" />
+<rect x="421" y="730" width="20" height="22" rx="1" fill="#DCC59F" stroke="#956A41" stroke-width="0.8" />
+<rect x="449" y="730" width="20" height="22" rx="1" fill="#EBCBC0" stroke="#956A41" stroke-width="0.8" />
+<rect x="563" y="716" width="118" height="62" rx="5" fill="#E9D5B8" stroke="#956A41" stroke-width="2.3" />
+<rect x="573" y="723" width="98" height="43" rx="3" fill="#FAF2E2" stroke="#956A41" stroke-width="1.2" />
+<rect x="563" y="763" width="118" height="15" rx="0" fill="#FAF1DE" stroke="#956A41" stroke-width="1.2" />
+<rect x="564.0" y="763" width="7.3" height="14.5" rx="0" fill="#C96E53" stroke="none" stroke-width="1" />
+<rect x="578.6" y="763" width="7.3" height="14.5" rx="0" fill="#C96E53" stroke="none" stroke-width="1" />
+<rect x="593.2" y="763" width="7.3" height="14.5" rx="0" fill="#C96E53" stroke="none" stroke-width="1" />
+<rect x="607.8" y="763" width="7.3" height="14.5" rx="0" fill="#C96E53" stroke="none" stroke-width="1" />
+<rect x="622.4" y="763" width="7.3" height="14.5" rx="0" fill="#C96E53" stroke="none" stroke-width="1" />
+<rect x="637.0" y="763" width="7.3" height="14.5" rx="0" fill="#C96E53" stroke="none" stroke-width="1" />
+<rect x="651.6" y="763" width="7.3" height="14.5" rx="0" fill="#C96E53" stroke="none" stroke-width="1" />
+<rect x="666.2" y="763" width="7.3" height="14.5" rx="0" fill="#C96E53" stroke="none" stroke-width="1" />
+<rect x="575" y="778" width="16" height="5" rx="1.6" fill="#382F2A" stroke="#382F2A" stroke-width="1" />
+<rect x="653" y="778" width="16" height="5" rx="1.6" fill="#382F2A" stroke="#382F2A" stroke-width="1" />
+<line x1="681" y1="735" x2="694" y2="735" stroke="#956A41" stroke-width="3" stroke-linecap="round" />
+<line x1="681" y1="759" x2="694" y2="759" stroke="#956A41" stroke-width="3" stroke-linecap="round" />
+<line x1="694" y1="735" x2="694" y2="759" stroke="#382F2A" stroke-width="3" stroke-linecap="round" />
+<rect x="582" y="730" width="20" height="22" rx="1" fill="#EBCBC0" stroke="#956A41" stroke-width="0.8" />
+<rect x="610" y="730" width="20" height="22" rx="1" fill="#DCC59F" stroke="#956A41" stroke-width="0.8" />
+<rect x="638" y="730" width="20" height="22" rx="1" fill="#EBCBC0" stroke="#956A41" stroke-width="0.8" />
+<text x="810" y="694" text-anchor="start" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="23" font-weight="700" letter-spacing="0">室外配重邮筒</text>
+<rect x="829" y="719" width="44" height="44" rx="5" fill="#EFDFCC" stroke="#956A41" stroke-width="1.5" />
+<circle cx="851" cy="741" r="17" fill="#B4483C" stroke="#A72821" stroke-width="1.8"/>
+<rect x="843" y="744" width="16" height="2.5" rx="1" fill="#F9ECCF" stroke="none" stroke-width="1" />
+<path d="M 842 735 Q 851 725 860 735" fill="none" stroke="#EBCB9F" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="851" y="796" text-anchor="middle" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="20" font-weight="700" letter-spacing="0">羊</text>
+<rect x="941" y="719" width="44" height="44" rx="5" fill="#EFDFCC" stroke="#956A41" stroke-width="1.5" />
+<circle cx="963" cy="741" r="17" fill="#B4483C" stroke="#A72821" stroke-width="1.8"/>
+<rect x="955" y="744" width="16" height="2.5" rx="1" fill="#F9ECCF" stroke="none" stroke-width="1" />
+<path d="M 954 735 Q 963 725 972 735" fill="none" stroke="#EBCB9F" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="963" y="796" text-anchor="middle" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="20" font-weight="700" letter-spacing="0">龙</text>
+<rect x="1053" y="719" width="44" height="44" rx="5" fill="#EFDFCC" stroke="#956A41" stroke-width="1.5" />
+<circle cx="1075" cy="741" r="17" fill="#B4483C" stroke="#A72821" stroke-width="1.8"/>
+<rect x="1067" y="744" width="16" height="2.5" rx="1" fill="#F9ECCF" stroke="none" stroke-width="1" />
+<path d="M 1066 735 Q 1075 725 1084 735" fill="none" stroke="#EBCB9F" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="1075" y="796" text-anchor="middle" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="20" font-weight="700" letter-spacing="0">狮</text>
+<line x1="63" y1="862" x2="1150" y2="862" stroke="#D7C9B7" stroke-width="1" stroke-linecap="round" />
+<text x="65" y="907" text-anchor="start" fill="#956A41" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="700" letter-spacing="0">布置依据</text>
+<text x="175" y="907" text-anchor="start" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="20" font-weight="400" letter-spacing="0">车辆营业面朝向访客，打卡拍摄位与寄信等候区分开。</text>
+<text x="175" y="942" text-anchor="start" fill="#776A60" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" font-weight="400" letter-spacing="0">按现场复尺调整间距、入口方向和后场位置。</text>
+<text x="1245" y="103" text-anchor="start" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="32" font-weight="700" letter-spacing="0">游览动线</text>
+<line x1="1246" y1="124" x2="1544" y2="124" stroke="#956A41" stroke-width="1.2" stroke-linecap="round" />
+<polygon points="1285.20,183.00 1287.88,185.13 1287.52,187.23 1284.29,188.35 1283.60,190.03 1285.09,193.11 1283.85,194.85 1280.46,194.46 1279.10,195.67 1279.11,199.09 1277.24,200.12 1274.35,198.29 1272.60,198.79 1271.13,201.88 1269.00,202.00 1267.19,199.10 1265.40,198.79 1262.72,200.93 1260.76,200.12 1260.38,196.72 1258.90,195.67 1255.56,196.44 1254.15,194.85 1255.28,191.62 1254.40,190.03 1251.07,189.28 1250.48,187.23 1252.90,184.81 1252.80,183.00 1250.12,180.87 1250.48,178.77 1253.71,177.65 1254.40,175.97 1252.91,172.89 1254.15,171.15 1257.54,171.54 1258.90,170.33 1258.89,166.91 1260.76,165.88 1263.65,167.71 1265.40,167.21 1266.87,164.12 1269.00,164.00 1270.81,166.90 1272.60,167.21 1275.28,165.07 1277.24,165.88 1277.62,169.28 1279.10,170.33 1282.44,169.56 1283.85,171.15 1282.72,174.38 1283.60,175.97 1286.93,176.72 1287.52,178.77 1285.10,181.19" fill="#A72821" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="1269" cy="183" r="13" fill="none" stroke="#E9BDB0" stroke-width="0.8"/>
+<text x="1269" y="188.1" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14.45" font-weight="700" letter-spacing="0">01</text>
+<text x="1305" y="187" text-anchor="start" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="23" font-weight="700" letter-spacing="0">移动邮局车</text>
+<text x="1305" y="217" text-anchor="start" fill="#79695C" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" font-weight="400" letter-spacing="0">点单取餐，领取明信片</text>
+<polygon points="1285.20,275.00 1287.88,277.13 1287.52,279.23 1284.29,280.35 1283.60,282.03 1285.09,285.11 1283.85,286.85 1280.46,286.46 1279.10,287.67 1279.11,291.09 1277.24,292.12 1274.35,290.29 1272.60,290.79 1271.13,293.88 1269.00,294.00 1267.19,291.10 1265.40,290.79 1262.72,292.93 1260.76,292.12 1260.38,288.72 1258.90,287.67 1255.56,288.44 1254.15,286.85 1255.28,283.62 1254.40,282.03 1251.07,281.28 1250.48,279.23 1252.90,276.81 1252.80,275.00 1250.12,272.87 1250.48,270.77 1253.71,269.65 1254.40,267.97 1252.91,264.89 1254.15,263.15 1257.54,263.54 1258.90,262.33 1258.89,258.91 1260.76,257.88 1263.65,259.71 1265.40,259.21 1266.87,256.12 1269.00,256.00 1270.81,258.90 1272.60,259.21 1275.28,257.07 1277.24,257.88 1277.62,261.28 1279.10,262.33 1282.44,261.56 1283.85,263.15 1282.72,266.38 1283.60,267.97 1286.93,268.72 1287.52,270.77 1285.10,273.19" fill="#A72821" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="1269" cy="275" r="13" fill="none" stroke="#E9BDB0" stroke-width="0.8"/>
+<text x="1269" y="280.1" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14.45" font-weight="700" letter-spacing="0">02</text>
+<text x="1305" y="279" text-anchor="start" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="23" font-weight="700" letter-spacing="0">敲章台</text>
+<text x="1305" y="309" text-anchor="start" fill="#79695C" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" font-weight="400" letter-spacing="0">选章并完成盖印</text>
+<polygon points="1285.20,367.00 1287.88,369.13 1287.52,371.23 1284.29,372.35 1283.60,374.03 1285.09,377.11 1283.85,378.85 1280.46,378.46 1279.10,379.67 1279.11,383.09 1277.24,384.12 1274.35,382.29 1272.60,382.79 1271.13,385.88 1269.00,386.00 1267.19,383.10 1265.40,382.79 1262.72,384.93 1260.76,384.12 1260.38,380.72 1258.90,379.67 1255.56,380.44 1254.15,378.85 1255.28,375.62 1254.40,374.03 1251.07,373.28 1250.48,371.23 1252.90,368.81 1252.80,367.00 1250.12,364.87 1250.48,362.77 1253.71,361.65 1254.40,359.97 1252.91,356.89 1254.15,355.15 1257.54,355.54 1258.90,354.33 1258.89,350.91 1260.76,349.88 1263.65,351.71 1265.40,351.21 1266.87,348.12 1269.00,348.00 1270.81,350.90 1272.60,351.21 1275.28,349.07 1277.24,349.88 1277.62,353.28 1279.10,354.33 1282.44,353.56 1283.85,355.15 1282.72,358.38 1283.60,359.97 1286.93,360.72 1287.52,362.77 1285.10,365.19" fill="#A72821" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="1269" cy="367" r="13" fill="none" stroke="#E9BDB0" stroke-width="0.8"/>
+<text x="1269" y="372.1" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14.45" font-weight="700" letter-spacing="0">03</text>
+<text x="1305" y="371" text-anchor="start" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="23" font-weight="700" letter-spacing="0">生肖邮票墙</text>
+<text x="1305" y="401" text-anchor="start" fill="#79695C" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" font-weight="400" letter-spacing="0">在邮票墙前合影</text>
+<polygon points="1285.20,459.00 1287.88,461.13 1287.52,463.23 1284.29,464.35 1283.60,466.03 1285.09,469.11 1283.85,470.85 1280.46,470.46 1279.10,471.67 1279.11,475.09 1277.24,476.12 1274.35,474.29 1272.60,474.79 1271.13,477.88 1269.00,478.00 1267.19,475.10 1265.40,474.79 1262.72,476.93 1260.76,476.12 1260.38,472.72 1258.90,471.67 1255.56,472.44 1254.15,470.85 1255.28,467.62 1254.40,466.03 1251.07,465.28 1250.48,463.23 1252.90,460.81 1252.80,459.00 1250.12,456.87 1250.48,454.77 1253.71,453.65 1254.40,451.97 1252.91,448.89 1254.15,447.15 1257.54,447.54 1258.90,446.33 1258.89,442.91 1260.76,441.88 1263.65,443.71 1265.40,443.21 1266.87,440.12 1269.00,440.00 1270.81,442.90 1272.60,443.21 1275.28,441.07 1277.24,441.88 1277.62,445.28 1279.10,446.33 1282.44,445.56 1283.85,447.15 1282.72,450.38 1283.60,451.97 1286.93,452.72 1287.52,454.77 1285.10,457.19" fill="#A72821" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="1269" cy="459" r="13" fill="none" stroke="#E9BDB0" stroke-width="0.8"/>
+<text x="1269" y="464.1" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14.45" font-weight="700" letter-spacing="0">04</text>
+<text x="1305" y="463" text-anchor="start" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="23" font-weight="700" letter-spacing="0">造型邮筒</text>
+<text x="1305" y="493" text-anchor="start" fill="#79695C" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" font-weight="400" letter-spacing="0">选择羊、龙或狮子投递</text>
+<polygon points="1285.20,551.00 1287.88,553.13 1287.52,555.23 1284.29,556.35 1283.60,558.03 1285.09,561.11 1283.85,562.85 1280.46,562.46 1279.10,563.67 1279.11,567.09 1277.24,568.12 1274.35,566.29 1272.60,566.79 1271.13,569.88 1269.00,570.00 1267.19,567.10 1265.40,566.79 1262.72,568.93 1260.76,568.12 1260.38,564.72 1258.90,563.67 1255.56,564.44 1254.15,562.85 1255.28,559.62 1254.40,558.03 1251.07,557.28 1250.48,555.23 1252.90,552.81 1252.80,551.00 1250.12,548.87 1250.48,546.77 1253.71,545.65 1254.40,543.97 1252.91,540.89 1254.15,539.15 1257.54,539.54 1258.90,538.33 1258.89,534.91 1260.76,533.88 1263.65,535.71 1265.40,535.21 1266.87,532.12 1269.00,532.00 1270.81,534.90 1272.60,535.21 1275.28,533.07 1277.24,533.88 1277.62,537.28 1279.10,538.33 1282.44,537.56 1283.85,539.15 1282.72,542.38 1283.60,543.97 1286.93,544.72 1287.52,546.77 1285.10,549.19" fill="#A72821" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="1269" cy="551" r="13" fill="none" stroke="#E9BDB0" stroke-width="0.8"/>
+<text x="1269" y="556.1" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14.45" font-weight="700" letter-spacing="0">05</text>
+<text x="1305" y="555" text-anchor="start" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="23" font-weight="700" letter-spacing="0">市集花车</text>
+<text x="1305" y="585" text-anchor="start" fill="#79695C" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" font-weight="400" letter-spacing="0">浏览市集后离场</text>
+<text x="1245" y="685" text-anchor="start" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="25" font-weight="700" letter-spacing="0">图例</text>
+<line x1="1246" y1="705" x2="1544" y2="705" stroke="#D7C9B7" stroke-width="1" stroke-linecap="round" />
+<line x1="1248" y1="751" x2="1286" y2="751" stroke="#DBA092" stroke-width="3" stroke-linecap="round" />
+<g transform="translate(1284 751) rotate(0)">
+<path d="M -6 -5 L 0 0 L -6 5" fill="none" stroke="#A72821" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="1307" y="758" text-anchor="start" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="400" letter-spacing="0">访客行走方向</text>
+<line x1="1248" y1="793" x2="1286" y2="793" stroke="#5F7070" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<g transform="translate(1284 793) rotate(0)">
+<path d="M -6 -5 L 0 0 L -6 5" fill="none" stroke="#5F7070" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="1307" y="800" text-anchor="start" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="400" letter-spacing="0">后场补给动线</text>
+<rect x="1250.3" y="827" width="5.4" height="16" rx="1" fill="#FCF9F3" stroke="#5F7070" stroke-width="1.5" />
+<circle cx="1253" cy="827" r="2.4" fill="#5F7070" stroke="none" stroke-width="1"/>
+<circle cx="1253" cy="843" r="2.4" fill="#5F7070" stroke="none" stroke-width="1"/>
+<rect x="1276.3" y="827" width="5.4" height="16" rx="1" fill="#FCF9F3" stroke="#5F7070" stroke-width="1.5" />
+<circle cx="1279" cy="827" r="2.4" fill="#5F7070" stroke="none" stroke-width="1"/>
+<circle cx="1279" cy="843" r="2.4" fill="#5F7070" stroke="none" stroke-width="1"/>
+<rect x="1245" y="832.5" width="42" height="5" rx="1.3" fill="#5F7070" stroke="#5F7070" stroke-width="1" />
+<text x="1307" y="842" text-anchor="start" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="400" letter-spacing="0">带轮磁吸板</text>
+<text x="1307" y="870" text-anchor="start" fill="#79695C" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="15" font-weight="400" letter-spacing="0">板面高 180 × 宽 60 cm</text>
+<polygon points="1280.20,915.00 1282.90,916.79 1282.60,918.56 1279.46,919.36 1278.89,920.73 1280.55,923.51 1279.51,924.98 1276.33,924.33 1275.23,925.32 1275.51,928.55 1273.94,929.42 1271.36,927.46 1269.94,927.87 1268.79,930.90 1267.00,931.00 1265.52,928.12 1264.06,927.87 1261.72,930.10 1260.06,929.42 1259.98,926.18 1258.77,925.32 1255.69,926.31 1254.49,924.98 1255.82,922.02 1255.11,920.73 1251.90,920.28 1251.40,918.56 1253.88,916.48 1253.80,915.00 1251.10,913.21 1251.40,911.44 1254.54,910.64 1255.11,909.27 1253.45,906.49 1254.49,905.02 1257.67,905.67 1258.77,904.68 1258.49,901.45 1260.06,900.58 1262.64,902.54 1264.06,902.13 1265.21,899.10 1267.00,899.00 1268.48,901.88 1269.94,902.13 1272.28,899.90 1273.94,900.58 1274.02,903.82 1275.23,904.68 1278.31,903.69 1279.51,905.02 1278.18,907.98 1278.89,909.27 1282.10,909.72 1282.60,911.44 1280.12,913.52" fill="#A72821" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="1267" cy="915" r="10" fill="none" stroke="#E9BDB0" stroke-width="0.8"/>
+<text x="1267" y="919.2" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11.9" font-weight="700" letter-spacing="0">01</text>
+<text x="1307" y="921" text-anchor="start" fill="#382F2A" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="400" letter-spacing="0">造型地贴，共 5 处</text>
+</svg>

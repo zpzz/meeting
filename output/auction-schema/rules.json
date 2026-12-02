@@ -1,0 +1,273 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "| TABLE_NAME | CONSTRAINT_NAME | REFERENCED_TABLE_NAME | UPDATE_RULE | DELETE_RULE |\n|---|---|---|---|---|\n| marketplace_auction_trade_work_orders | fk_matwo_car | sys_cars | NO ACTION | NO ACTION |\n| marketplace_auction_trade_work_orders | fk_matwo_deposit_reference | marketplace_auction_work_orders | NO ACTION | NO ACTION |\n| marketplace_auction_trade_work_orders | fk_matwo_processed_by | sys_users | NO ACTION | NO ACTION |\n| marketplace_auction_trade_work_orders | fk_matwo_session_car | sys_car_auction_settings | NO ACTION | NO ACTION |\n| marketplace_auction_trade_work_orders | fk_matwo_user | auction_users | NO ACTION | NO ACTION |\n| marketplace_auction_work_orders | fk_mawo_car | sys_cars | NO ACTION | NO ACTION |\n| marketplace_auction_work_orders | fk_mawo_expired_by | sys_users | NO ACTION | NO ACTION |\n| marketplace_auction_work_orders | fk_mawo_session_car | sys_car_auction_settings | NO ACTION | NO ACTION |\n| marketplace_auction_work_orders | fk_mawo_user | auction_users | NO ACTION | NO ACTION |\n| marketplace_fixed_price_deposit_work_orders | fk_mfpd_car | sys_cars | NO ACTION | NO ACTION |\n| marketplace_fixed_price_deposit_work_orders | fk_mfpd_expired_by | sys_users | NO ACTION | NO ACTION |\n| marketplace_fixed_price_deposit_work_orders | fk_mfpd_user | auction_users | NO ACTION | NO ACTION |\n| marketplace_fixed_price_work_orders | fk_mfwo_car | sys_cars | NO ACTION | NO ACTION |\n| marketplace_fixed_price_work_orders | fk_mfwo_deposit | marketplace_fixed_price_deposit_work_orders | NO ACTION | NO ACTION |\n| marketplace_fixed_price_work_orders | fk_mfwo_processed_by | sys_users | NO ACTION | NO ACTION |\n| marketplace_fixed_price_work_orders | fk_mfwo_user | auction_users | NO ACTION | NO ACTION |\n| marketplace_inquiry_work_orders | fk_miwo_assigned_staff | sys_users | NO ACTION | NO ACTION |\n| marketplace_inquiry_work_orders | fk_miwo_car | sys_cars | NO ACTION | NO ACTION |\n| marketplace_inquiry_work_orders | fk_miwo_closed_by | sys_users | NO ACTION | NO ACTION |\n| marketplace_inquiry_work_orders | fk_miwo_user | auction_users | NO ACTION | NO ACTION |\n| member_points_adjustment_history | fk_mpah_operator | sys_users | NO ACTION | NO ACTION |\n| member_points_adjustment_history | fk_mpah_user | auction_users | NO ACTION | NO ACTION |\n| sys_car_auction_settings | fk_car_auction_settings_currency | sys_car_sales | NO ACTION | NO ACTION |\n| sys_car_brands | fk_car_brand_country | sys_countries | CASCADE | SET NULL |\n| sys_car_damages | fk_car_damage_car | sys_cars | NO ACTION | NO ACTION |\n| sys_car_damages | fk_car_damage_type | sys_car_damage_types | NO ACTION | NO ACTION |\n| sys_car_fees | fk_car_fee_listing | sys_car_sales | NO ACTION | NO ACTION |\n| sys_car_images | fk_car_image_car | sys_cars | NO ACTION | NO ACTION |\n| sys_car_inspection_reports | fk_car_report_car | sys_cars | NO ACTION | NO ACTION |\n| sys_car_manufacturers | fk_car_manufacturer_country | sys_countries | CASCADE | SET NULL |\n| sys_car_sales | fk_car_sale_car | sys_cars | NO ACTION | NO ACTION |\n| sys_car_translations | fk_car_translation_car | sys_cars | NO ACTION | NO ACTION |\n| sys_cars | fk_car_brand | sys_car_brands | NO ACTION | NO ACTION |\n| sys_cars | fk_car_manufacturer | sys_car_manufacturers | NO ACTION | NO ACTION |\n(34 rows, 101ms)"
+    }
+  ],
+  "structuredContent": {
+    "result": {
+      "columns": [
+        "TABLE_NAME",
+        "CONSTRAINT_NAME",
+        "REFERENCED_TABLE_NAME",
+        "UPDATE_RULE",
+        "DELETE_RULE"
+      ],
+      "column_types": [
+        "varchar",
+        "varchar",
+        "varchar",
+        "enum",
+        "enum"
+      ],
+      "column_sortables": [],
+      "rows": [
+        [
+          "marketplace_auction_trade_work_orders",
+          "fk_matwo_car",
+          "sys_cars",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_auction_trade_work_orders",
+          "fk_matwo_deposit_reference",
+          "marketplace_auction_work_orders",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_auction_trade_work_orders",
+          "fk_matwo_processed_by",
+          "sys_users",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_auction_trade_work_orders",
+          "fk_matwo_session_car",
+          "sys_car_auction_settings",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_auction_trade_work_orders",
+          "fk_matwo_user",
+          "auction_users",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_auction_work_orders",
+          "fk_mawo_car",
+          "sys_cars",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_auction_work_orders",
+          "fk_mawo_expired_by",
+          "sys_users",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_auction_work_orders",
+          "fk_mawo_session_car",
+          "sys_car_auction_settings",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_auction_work_orders",
+          "fk_mawo_user",
+          "auction_users",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_fixed_price_deposit_work_orders",
+          "fk_mfpd_car",
+          "sys_cars",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_fixed_price_deposit_work_orders",
+          "fk_mfpd_expired_by",
+          "sys_users",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_fixed_price_deposit_work_orders",
+          "fk_mfpd_user",
+          "auction_users",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_fixed_price_work_orders",
+          "fk_mfwo_car",
+          "sys_cars",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_fixed_price_work_orders",
+          "fk_mfwo_deposit",
+          "marketplace_fixed_price_deposit_work_orders",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_fixed_price_work_orders",
+          "fk_mfwo_processed_by",
+          "sys_users",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_fixed_price_work_orders",
+          "fk_mfwo_user",
+          "auction_users",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_inquiry_work_orders",
+          "fk_miwo_assigned_staff",
+          "sys_users",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_inquiry_work_orders",
+          "fk_miwo_car",
+          "sys_cars",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_inquiry_work_orders",
+          "fk_miwo_closed_by",
+          "sys_users",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "marketplace_inquiry_work_orders",
+          "fk_miwo_user",
+          "auction_users",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "member_points_adjustment_history",
+          "fk_mpah_operator",
+          "sys_users",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "member_points_adjustment_history",
+          "fk_mpah_user",
+          "auction_users",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "sys_car_auction_settings",
+          "fk_car_auction_settings_currency",
+          "sys_car_sales",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "sys_car_brands",
+          "fk_car_brand_country",
+          "sys_countries",
+          "CASCADE",
+          "SET NULL"
+        ],
+        [
+          "sys_car_damages",
+          "fk_car_damage_car",
+          "sys_cars",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "sys_car_damages",
+          "fk_car_damage_type",
+          "sys_car_damage_types",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "sys_car_fees",
+          "fk_car_fee_listing",
+          "sys_car_sales",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "sys_car_images",
+          "fk_car_image_car",
+          "sys_cars",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "sys_car_inspection_reports",
+          "fk_car_report_car",
+          "sys_cars",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "sys_car_manufacturers",
+          "fk_car_manufacturer_country",
+          "sys_countries",
+          "CASCADE",
+          "SET NULL"
+        ],
+        [
+          "sys_car_sales",
+          "fk_car_sale_car",
+          "sys_cars",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "sys_car_translations",
+          "fk_car_translation_car",
+          "sys_cars",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "sys_cars",
+          "fk_car_brand",
+          "sys_car_brands",
+          "NO ACTION",
+          "NO ACTION"
+        ],
+        [
+          "sys_cars",
+          "fk_car_manufacturer",
+          "sys_car_manufacturers",
+          "NO ACTION",
+          "NO ACTION"
+        ]
+      ],
+      "affected_rows": 0,
+      "execution_time_ms": 101,
+      "truncated": false,
+      "session_id": null,
+      "has_more": false
+    }
+  },
+  "isError": false
+}

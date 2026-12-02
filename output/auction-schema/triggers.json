@@ -1,0 +1,34 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "| TRIGGER_NAME | EVENT_OBJECT_TABLE | EVENT_MANIPULATION | ACTION_TIMING | ACTION_STATEMENT |\n|---|---|---|---|---|\n(0 rows, 14ms)"
+    }
+  ],
+  "structuredContent": {
+    "result": {
+      "columns": [
+        "TRIGGER_NAME",
+        "EVENT_OBJECT_TABLE",
+        "EVENT_MANIPULATION",
+        "ACTION_TIMING",
+        "ACTION_STATEMENT"
+      ],
+      "column_types": [
+        "varchar",
+        "varchar",
+        "enum",
+        "enum",
+        "text"
+      ],
+      "column_sortables": [],
+      "rows": [],
+      "affected_rows": 0,
+      "execution_time_ms": 14,
+      "truncated": false,
+      "session_id": null,
+      "has_more": false
+    }
+  },
+  "isError": false
+}
