@@ -34,11 +34,13 @@ const hashes = scripts.map(s=>"'sha256-"+createHash('sha256').update(s,'utf8').d
 const policy = "default-src 'none'; script-src "+hashes.join(' ')+
   "; style-src 'unsafe-inline'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'";
 html = html.replace('<head>',()=>'<head><meta http-equiv="Content-Security-Policy" content="'+policy+'"><meta name="referrer" content="no-referrer">');
-// Publish only the two handbooks and the validated public question snapshot.
+// Keep the public documents explicit so local drafts never enter the Pages artifact.
 const out = offline ? 'build/handbook' : await mkdtemp(join(tmpdir(),'meeting-pages-'));
 await mkdir(out,{recursive:true});
 await writeFile(join(out,'index.html'),html);
-await writeFile(join(out,'projects.html'),await read('projects.html'));
+for (const name of ['projects.html', 'marketing-prd.html', 'service-prd.html']) {
+  await writeFile(join(out, name), await read(name));
+}
 await writeFile(join(out,'questions.json'),safe);
 console.log(topics.length+' topics, '+topics.reduce((n,t)=>n+t.rows.length,0)+' originals, '+added.length+' additions.');
 if (!offline) {
