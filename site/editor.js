@@ -173,14 +173,34 @@
     install(next.sort((a,b)=>a.issue-b.issue),retiring?0:result.number);
     toast((retiring?'已下架':editing?'修改已提交':'新题已提交')+'，其他设备可点「同步最新」立即查看');
   }
+  async function publishedSnapshot() {
+    const response = await fetch('./questions.json?ts='+Date.now(),{
+      cache:'no-store', credentials:'omit', redirect:'error', signal:AbortSignal.timeout(10000)
+    });
+    if (!response.ok) throw new Error('暂时无法同步，已保留当前题库。');
+    const list = await response.json();
+    if (!Array.isArray(list)) throw new Error('题库格式异常，已保留当前题库。');
+    return list.map(item=>{
+      if (bank.check(item,DB.length) || !Number.isSafeInteger(item.issue) || item.issue<=0)
+        throw new Error('题目格式异常，已保留当前题库。');
+      const {q,a,b,f,g,j,type,star,issue,updated} = item;
+      return {q,a,b,f,g,j,type,star,issue,updated};
+    });
+  }
   async function refresh(button) {
     if (busy) return;
     busy = true; button.disabled = true; button.textContent = '同步中…';
     try {
-      const items = await bank.list(request,DB.length);
+      let items, fallback=false;
+      try { items = await bank.list(request,DB.length); }
+      catch (e) {
+        if (location.protocol!=='https:') throw e;
+        items = await publishedSnapshot();
+        fallback = true;
+      }
       if (mode==='published' && button.isConnected) {
         install(items);
-        toast('已同步，新增题库共 '+items.length+' 道题');
+        toast(fallback?'已同步网站发布版，新提交的题目可能稍后显示':'已同步，新增题库共 '+items.length+' 道题');
       }
     } catch (e) { toast(e.message); }
     finally { busy=false;button.disabled=false;button.textContent='同步最新'; }

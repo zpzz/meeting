@@ -32,12 +32,13 @@ const scripts = Array.from(html.matchAll(/<script>([\s\S]*?)<\/script>/g), ([,s]
 if (scripts.length!==3 || html.includes('<script src=')) throw Error('Unexpected script tags');
 const hashes = scripts.map(s=>"'sha256-"+createHash('sha256').update(s,'utf8').digest('base64')+"'");
 const policy = "default-src 'none'; script-src "+hashes.join(' ')+
-  "; style-src 'unsafe-inline'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'";
+  "; style-src 'unsafe-inline'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'";
 html = html.replace('<head>',()=>'<head><meta http-equiv="Content-Security-Policy" content="'+policy+'"><meta name="referrer" content="no-referrer">');
-// Only a newly created directory containing this HTML is eligible for upload.
+// Deploy only the page and its validated public question snapshot.
 const out = offline ? 'build/handbook' : await mkdtemp(join(tmpdir(),'meeting-pages-'));
 await mkdir(out,{recursive:true});
 await writeFile(join(out,'index.html'),html);
+await writeFile(join(out,'questions.json'),safe);
 console.log(topics.length+' topics, '+topics.reduce((n,t)=>n+t.rows.length,0)+' originals, '+added.length+' additions.');
 if (!offline) {
   const {appendFile} = await import('node:fs/promises');
