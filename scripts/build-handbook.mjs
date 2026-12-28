@@ -38,7 +38,7 @@ html = html.replace('<head>',()=>'<head><meta http-equiv="Content-Security-Polic
 const out = offline ? 'build/handbook' : await mkdtemp(join(tmpdir(),'meeting-pages-'));
 await mkdir(out,{recursive:true});
 await writeFile(join(out,'index.html'),html);
-for (const name of ['projects.html', 'marketing-prd.html', 'service-prd.html']) {
+for (const name of ['projects.html', 'marketing-prd.html', 'service-prd.html', 'marketing-notes.html', 'service-notes.html', 'vpp-notes.html']) {
   await writeFile(join(out, name), await read(name));
 }
 await writeFile(join(out,'questions.json'),safe);
